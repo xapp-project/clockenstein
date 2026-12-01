@@ -1,3 +1,15 @@
+clockenstein (2.0.6) adrien; urgency=medium
+
+  [ Balló György ]
+  * Fix window size not being saved on close (#31)
+
+  [ Clement Lefebvre ]
+  * Reduce default window size (#32)
+  * caldav: Also try "remote.php/dav" when getting an exception
+  * caldav: Same fix as previous commit but show the right error to user
+
+ -- Clement Lefebvre <root@linuxmint.com>  Tue, 01 Dec 2026 10:30:34 +0000
+
 clockenstein (2.0.5) adrien; urgency=medium
 
   * l10n: Update translations
