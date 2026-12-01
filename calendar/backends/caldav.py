@@ -242,7 +242,14 @@ class CalDAVBackend(RemoteBackend):
 
     def _discover(self, url, username, password):
         try:
-            client, calendars = self._open(url, username, password)
+            try:
+                client, calendars = self._open(url, username, password)
+            except Exception:
+                # A bare Nextcloud address usually fails outright rather than
+                # returning no calendars, so try the long URL before giving up.
+                if "remote.php/dav" in url:
+                    raise
+                calendars = None
             if not calendars and not "remote.php/dav" in url:
                 url = url.rstrip("/") + "/remote.php/dav/"
                 client, calendars = self._open(url, username, password)
