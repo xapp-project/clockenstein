@@ -265,7 +265,11 @@ class ClocksWindow(Gtk.ApplicationWindow):
                     datetime.date.fromisoformat(alarm["date"]),
                     datetime.time.fromisoformat(alarm["time"]),
                 )
-            return 1, _get_next_alarm_time(alarm, now, include_disabled=True)
+            trigger = _get_next_alarm_time(alarm, now, include_disabled=True)
+            if trigger is None:
+                # Alarms that never fire (e.g. legacy rows) go last.
+                return 2, datetime.datetime.max
+            return 1, trigger
 
         for alarm in sorted(alarms, key=next_time_key):
             self.list_box.add(self._alarm_row(alarm))
