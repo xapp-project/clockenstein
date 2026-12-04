@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 13:40+0000\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 #: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
 #: calendar/calendar_app.py:74 calendar/event_dialog.py:183
 #: calendar/event_dialog.py:190 calendar/main_window.py:36
-#: calendar/main_window.py:194 calendar/store.py:60 calendar/store.py:72
-#: calendar/backends/caldav.py:293 calendar/backends/caldav.py:295
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
 msgid "Calendar"
 msgstr ""
 
@@ -36,10 +36,9 @@ msgstr ""
 msgid "calendar;event;appointment;Google;CalDAV;Nextcloud;"
 msgstr ""
 
-#: data/org.x.clockenstein.Clocks.desktop.in:2
-#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9 clocks/clocks_app.py:116
-#: clocks/clocks_app.py:720
-msgid "Clocks"
+#: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
 msgstr ""
 
 #: data/org.x.clockenstein.Clocks.desktop.in:3
@@ -57,6 +56,10 @@ msgid ""
 "calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
 msgstr ""
 
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr ""
+
 #: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
 msgid ""
 "Clockenstein Clocks lets you create one-off and repeating alarms, each with "
@@ -64,11 +67,11 @@ msgid ""
 "since they are handled by the Clockenstein background service."
 msgstr ""
 
-#: calendar/event_dialog.py:82 clocks/clocks_app.py:418
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
 msgid "AM"
 msgstr ""
 
-#: calendar/event_dialog.py:83 clocks/clocks_app.py:419
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
 msgid "PM"
 msgstr ""
 
@@ -80,10 +83,10 @@ msgstr ""
 msgid "Event Details"
 msgstr ""
 
-#: calendar/event_dialog.py:121 calendar/main_window.py:815
-#: calendar/main_window.py:953 calendar/main_window.py:989
-#: calendar/main_window.py:1071 clocks/clocks_app.py:361
-#: clocks/clocks_app.py:499
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
 msgid "Cancel"
 msgstr ""
 
@@ -91,12 +94,12 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: calendar/event_dialog.py:123 clocks/clocks_app.py:363
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
 msgid "Delete"
 msgstr ""
 
-#: calendar/event_dialog.py:128 calendar/main_window.py:815
-#: clocks/clocks_app.py:365
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
 msgid "Save"
 msgstr ""
 
@@ -129,8 +132,8 @@ msgstr ""
 msgid "Title"
 msgstr ""
 
-#: calendar/event_dialog.py:187 calendar/main_window.py:509
-#: calendar/main_window.py:795
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
 msgid "Local"
 msgstr ""
 
@@ -161,7 +164,7 @@ msgid "Notes"
 msgstr ""
 
 #: calendar/event_dialog.py:383 calendar/event_dialog.py:481
-#: calendar/main_window.py:484 calendar/backends/google.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
 #: calendar/views/day_view.py:328 calendar/views/month_view.py:184
 #: calendar/views/month_view.py:330 calendar/views/month_view.py:345
 #: calendar/views/week_view.py:336
@@ -182,7 +185,7 @@ msgid "Saving…"
 msgstr ""
 
 #: calendar/event_dialog.py:431 calendar/event_dialog.py:468
-#: calendar/event_dialog.py:492 calendar/main_window.py:717
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
 #, python-format
 msgid "Error: %s"
 msgstr ""
@@ -196,344 +199,344 @@ msgstr ""
 msgid "This event will be permanently deleted."
 msgstr ""
 
-#: calendar/main_window.py:147 calendar/main_window.py:1354
+#: calendar/main_window.py:152 calendar/main_window.py:1364
 msgid "Synchronizing online calendars…"
 msgstr ""
 
-#: calendar/main_window.py:149 calendar/main_window.py:1356
+#: calendar/main_window.py:154 calendar/main_window.py:1366
 msgid "Synchronization finished"
 msgstr ""
 
-#: calendar/main_window.py:155 clocks/clocks_app.py:220
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
 msgid "The daemon is not running."
 msgstr ""
 
-#: calendar/main_window.py:156
+#: calendar/main_window.py:161
 msgid "Synchronization and reminders may be unavailable."
 msgstr ""
 
-#: calendar/main_window.py:159 clocks/clocks_app.py:222
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
 msgid "The notification agent is not running."
 msgstr ""
 
-#: calendar/main_window.py:160
+#: calendar/main_window.py:165
 msgid "Reminders may be unavailable."
 msgstr ""
 
-#: calendar/main_window.py:198 calendar/main_window.py:303
-#: calendar/main_window.py:756
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
 msgid "Calendars"
 msgstr ""
 
-#: calendar/main_window.py:201 calendar/preferences.py:15
+#: calendar/main_window.py:206 calendar/preferences.py:15
 msgid "Preferences"
 msgstr ""
 
-#: calendar/main_window.py:205
+#: calendar/main_window.py:210
 msgid "About"
 msgstr ""
 
-#: calendar/main_window.py:211
+#: calendar/main_window.py:216
 msgid "Main menu"
 msgstr ""
 
-#: calendar/main_window.py:221 calendar/main_window.py:448
-#: clocks/clocks_app.py:687
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
 msgid "Today"
 msgstr ""
 
-#: calendar/main_window.py:231 calendar/widgets/mini_calendar.py:131
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
 msgid "Month"
 msgstr ""
 
-#: calendar/main_window.py:231
+#: calendar/main_window.py:236
 msgid "Week"
 msgstr ""
 
-#: calendar/main_window.py:232
+#: calendar/main_window.py:237
 msgid "Day"
 msgstr ""
 
-#: calendar/main_window.py:240
+#: calendar/main_window.py:245
 msgid "New event (Ctrl+N)"
 msgstr ""
 
-#: calendar/main_window.py:359
+#: calendar/main_window.py:364
 msgid "A calendar application for Linux desktops"
 msgstr ""
 
-#: calendar/main_window.py:383 calendar/main_window.py:1369
+#: calendar/main_window.py:388 calendar/main_window.py:1379
 msgid "Some online calendars are disconnected (read-only)."
 msgstr ""
 
-#: calendar/main_window.py:419
+#: calendar/main_window.py:424
 #, python-format
 msgid "This date is outside the sync range for: %s. Events may be missing."
 msgstr ""
 
-#: calendar/main_window.py:449 clocks/clocks_app.py:689
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
 msgid "Tomorrow"
 msgstr ""
 
-#: calendar/main_window.py:450
+#: calendar/main_window.py:455
 msgid "Coming Up"
 msgstr ""
 
-#: calendar/main_window.py:460
+#: calendar/main_window.py:465
 msgid "No upcoming events"
 msgstr ""
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:527
 msgid "Online"
 msgstr ""
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:527
 msgid "Offline, read only"
 msgstr ""
 
-#: calendar/main_window.py:523
+#: calendar/main_window.py:528
 msgid "Sync every 2 hours"
 msgstr ""
 
-#: calendar/main_window.py:524
+#: calendar/main_window.py:529
 msgid "Sync every 15 minutes"
 msgstr ""
 
-#: calendar/main_window.py:538
+#: calendar/main_window.py:543
 msgid "Sync range"
 msgstr ""
 
-#: calendar/main_window.py:538
+#: calendar/main_window.py:543
 msgid "Status"
 msgstr ""
 
-#: calendar/main_window.py:539
+#: calendar/main_window.py:544
 msgid "Reminders"
 msgstr ""
 
-#: calendar/main_window.py:539
+#: calendar/main_window.py:544
 msgid "Visible"
 msgstr ""
 
-#: calendar/main_window.py:539
+#: calendar/main_window.py:544
 msgid "Actions"
 msgstr ""
 
-#: calendar/main_window.py:566
+#: calendar/main_window.py:571
 #, python-format
 msgid "Disconnect %s"
 msgstr ""
 
-#: calendar/main_window.py:574
+#: calendar/main_window.py:579
 msgid "Local calendars"
 msgstr ""
 
-#: calendar/main_window.py:584
+#: calendar/main_window.py:589
 msgid "My Calendars"
 msgstr ""
 
-#: calendar/main_window.py:585
+#: calendar/main_window.py:590
 msgid "Other Calendars"
 msgstr ""
 
-#: calendar/main_window.py:610
+#: calendar/main_window.py:615
 msgid "Show this calendar"
 msgstr ""
 
-#: calendar/main_window.py:624
+#: calendar/main_window.py:629
 msgid "Already synchronized less than 5 minutes ago"
 msgstr ""
 
-#: calendar/main_window.py:632 calendar/main_window.py:682
-#: calendar/main_window.py:948
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
 msgid "Refresh this calendar"
 msgstr ""
 
-#: calendar/main_window.py:653 clocks/clocks_app.py:317
-#: clocks/clocks_app.py:358
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
 msgid "Edit"
 msgstr ""
 
-#: calendar/main_window.py:662 calendar/main_window.py:872
+#: calendar/main_window.py:667 calendar/main_window.py:877
 msgid "Remove"
 msgstr ""
 
-#: calendar/main_window.py:707 calendar/main_window.py:711
+#: calendar/main_window.py:712 calendar/main_window.py:716
 msgid "2 years ahead"
 msgstr ""
 
-#: calendar/main_window.py:708
+#: calendar/main_window.py:713
 msgid "1 year ahead"
 msgstr ""
 
-#: calendar/main_window.py:709
+#: calendar/main_window.py:714
 msgid "3 months ahead"
 msgstr ""
 
-#: calendar/main_window.py:710
+#: calendar/main_window.py:715
 msgid "Too many events"
 msgstr ""
 
-#: calendar/main_window.py:719
+#: calendar/main_window.py:724
 msgid "Not synchronized"
 msgstr ""
 
-#: calendar/main_window.py:724
+#: calendar/main_window.py:729
 msgid "just now"
 msgstr ""
 
-#: calendar/main_window.py:727
+#: calendar/main_window.py:732
 msgid "1 minute ago"
 msgstr ""
 
-#: calendar/main_window.py:728
+#: calendar/main_window.py:733
 #, python-format
 msgid "%d minutes ago"
 msgstr ""
 
-#: calendar/main_window.py:731
-msgid "1 hour ago"
-msgstr ""
-
-#: calendar/main_window.py:732
-#, python-format
-msgid "%d hours ago"
-msgstr ""
-
-#: calendar/main_window.py:735
-msgid "1 day ago"
-msgstr ""
-
 #: calendar/main_window.py:736
-#, python-format
-msgid "%d days ago"
+msgid "1 hour ago"
 msgstr ""
 
 #: calendar/main_window.py:737
 #, python-format
+msgid "%d hours ago"
+msgstr ""
+
+#: calendar/main_window.py:740
+msgid "1 day ago"
+msgstr ""
+
+#: calendar/main_window.py:741
+#, python-format
+msgid "%d days ago"
+msgstr ""
+
+#: calendar/main_window.py:742
+#, python-format
 msgid "Last sync: %s"
 msgstr ""
 
-#: calendar/main_window.py:738
+#: calendar/main_window.py:743
 msgid "Not synced yet"
 msgstr ""
 
-#: calendar/main_window.py:757
+#: calendar/main_window.py:762
 msgid "Add a New Calendar…"
 msgstr ""
 
-#: calendar/main_window.py:797
+#: calendar/main_window.py:802
 msgid "CalDAV (Nextcloud, Memotoo, etc.)"
 msgstr ""
 
-#: calendar/main_window.py:814
+#: calendar/main_window.py:819
 msgid "Edit Calendar"
 msgstr ""
 
-#: calendar/main_window.py:823 calendar/main_window.py:962
-#: clocks/clocks_app.py:382
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
 msgid "Name"
 msgstr ""
 
-#: calendar/main_window.py:829 calendar/main_window.py:964
+#: calendar/main_window.py:834 calendar/main_window.py:969
 msgid "Color"
 msgstr ""
 
-#: calendar/main_window.py:863 calendar/store.py:77
+#: calendar/main_window.py:868 calendar/store.py:77
 msgid "At least one local calendar is required"
 msgstr ""
 
-#: calendar/main_window.py:870
+#: calendar/main_window.py:875
 #, python-format
 msgid "Remove %s?"
 msgstr ""
 
-#: calendar/main_window.py:873
+#: calendar/main_window.py:878
 msgid "All the events from this calendar will be permanently removed."
 msgstr ""
 
-#: calendar/main_window.py:892 calendar/main_window.py:927
+#: calendar/main_window.py:897 calendar/main_window.py:932
 #, python-format
 msgid "Refresh requested for %s…"
 msgstr ""
 
-#: calendar/main_window.py:909
+#: calendar/main_window.py:914
 msgid "Remind me about events in this calendar"
 msgstr ""
 
-#: calendar/main_window.py:926
+#: calendar/main_window.py:931
 msgid "Refresh requested"
 msgstr ""
 
-#: calendar/main_window.py:949
+#: calendar/main_window.py:954
 #, python-format
 msgid "Could not request refresh: %s"
 msgstr ""
 
-#: calendar/main_window.py:952
+#: calendar/main_window.py:957
 msgid "New Calendar"
 msgstr ""
 
-#: calendar/main_window.py:953
+#: calendar/main_window.py:958
 msgid "Create"
 msgstr ""
 
-#: calendar/main_window.py:983
+#: calendar/main_window.py:988
 msgid "No Google accounts were found in Online Accounts."
 msgstr ""
 
-#: calendar/main_window.py:988
+#: calendar/main_window.py:993
 msgid "Google Account"
 msgstr ""
 
-#: calendar/main_window.py:990 calendar/main_window.py:1071
+#: calendar/main_window.py:995 calendar/main_window.py:1076
 msgid "Connect"
 msgstr ""
 
-#: calendar/main_window.py:995
+#: calendar/main_window.py:1000
 msgid "Choose an account"
 msgstr ""
 
-#: calendar/main_window.py:1009 calendar/main_window.py:1013
-#: calendar/main_window.py:1090
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
 msgid "Connecting…"
 msgstr ""
 
-#: calendar/main_window.py:1025 calendar/main_window.py:1103
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
 msgid "Requesting initial synchronization…"
 msgstr ""
 
-#: calendar/main_window.py:1042
+#: calendar/main_window.py:1047
 msgid "Could not connect the Google account"
 msgstr ""
 
-#: calendar/main_window.py:1058
+#: calendar/main_window.py:1063
 msgid "Could not connect to the CalDAV server"
 msgstr ""
 
-#: calendar/main_window.py:1080
+#: calendar/main_window.py:1085
 msgid "Server URL"
 msgstr ""
 
-#: calendar/main_window.py:1080
+#: calendar/main_window.py:1085
 msgid "Username"
 msgstr ""
 
-#: calendar/main_window.py:1080
+#: calendar/main_window.py:1085
 msgid "Password"
 msgstr ""
 
-#: calendar/main_window.py:1114
+#: calendar/main_window.py:1119
 #, python-format
 msgid "Disconnect %s?"
 msgstr ""
 
-#: calendar/main_window.py:1117
+#: calendar/main_window.py:1122
 msgid ""
 "This online calendar will be disconnected and removed from the application."
 msgstr ""
 
-#: calendar/main_window.py:1316
+#: calendar/main_window.py:1326
 msgid "Connecting to online calendars…"
 msgstr ""
 
@@ -590,20 +593,20 @@ msgstr ""
 msgid "This CalDAV account is offline. It is now read-only."
 msgstr ""
 
-#: calendar/backends/caldav.py:273
+#: calendar/backends/caldav.py:283
 #, python-format
 msgid "Calendar CalDAV password for %s"
 msgstr ""
 
-#: calendar/backends/caldav.py:275
+#: calendar/backends/caldav.py:285
 msgid "Could not save the password in the keyring"
 msgstr ""
 
-#: calendar/backends/caldav.py:317
+#: calendar/backends/caldav.py:327
 msgid "A server URL is required"
 msgstr ""
 
-#: calendar/backends/caldav.py:321
+#: calendar/backends/caldav.py:331
 msgid "CalDAV server URLs must use HTTP or HTTPS"
 msgstr ""
 
@@ -689,97 +692,93 @@ msgstr[1] ""
 msgid "Alarm in %s"
 msgstr ""
 
-#: clocks/clocks_app.py:131
-msgid "Alarms"
-msgstr ""
-
-#: clocks/clocks_app.py:133
+#: clocks/clocks_app.py:138
 msgid "Add"
 msgstr ""
 
-#: clocks/clocks_app.py:150
+#: clocks/clocks_app.py:155
 msgid "No alarms are set"
 msgstr ""
 
-#: clocks/clocks_app.py:226
+#: clocks/clocks_app.py:231
 msgid "Alarms will not ring."
 msgstr ""
 
-#: clocks/clocks_app.py:249
+#: clocks/clocks_app.py:254
 #, python-format
 msgid "Could not load alarms: %s"
 msgstr ""
 
-#: clocks/clocks_app.py:297 agent/agent.py:98 agent/agent.py:192
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
 msgid "Alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:333
+#: clocks/clocks_app.py:346
 msgid "Could not update alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:358
+#: clocks/clocks_app.py:371
 msgid "New Alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:408
+#: clocks/clocks_app.py:421
 msgid "Time"
 msgstr ""
 
-#: clocks/clocks_app.py:448 clocks/clocks_app.py:558
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
 #, python-format
 msgid "Every %s"
 msgstr ""
 
-#: clocks/clocks_app.py:459
+#: clocks/clocks_app.py:472
 msgid "Choose a date"
 msgstr ""
 
-#: clocks/clocks_app.py:470
+#: clocks/clocks_app.py:483
 msgid "Clear date"
 msgstr ""
 
-#: clocks/clocks_app.py:488
+#: clocks/clocks_app.py:501
 msgid "Audio files"
 msgstr ""
 
-#: clocks/clocks_app.py:496
+#: clocks/clocks_app.py:509
 msgid "Choose a sound"
 msgstr ""
 
-#: clocks/clocks_app.py:500
+#: clocks/clocks_app.py:513
 msgid "Select"
 msgstr ""
 
-#: clocks/clocks_app.py:512
+#: clocks/clocks_app.py:525
 msgid "Play selected sound"
 msgstr ""
 
-#: clocks/clocks_app.py:518
+#: clocks/clocks_app.py:531
 msgid "Seconds between sounds"
 msgstr ""
 
-#: clocks/clocks_app.py:519
+#: clocks/clocks_app.py:532
 msgid "seconds"
 msgstr ""
 
-#: clocks/clocks_app.py:537
+#: clocks/clocks_app.py:550
 msgid "Sound"
 msgstr ""
 
-#: clocks/clocks_app.py:556 clocks/clocks_app.py:660
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
 msgid "Every day"
 msgstr ""
 
-#: clocks/clocks_app.py:639
+#: clocks/clocks_app.py:652
 msgid "Could not delete alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:640
+#: clocks/clocks_app.py:653
 msgid "Could not save alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:707
+#: clocks/clocks_app.py:720
 msgid "Could not open alarm database"
 msgstr ""
 
@@ -796,7 +795,7 @@ msgid "Snooze"
 msgstr ""
 
 #: agent/agent.py:212
-msgid "Open Clocks"
+msgid "Open Alarms"
 msgstr ""
 
 #: agent/agent.py:215 agent/agent.py:285
