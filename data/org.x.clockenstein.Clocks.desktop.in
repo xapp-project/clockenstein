@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=Clocks
+Name=Alarms
 Comment=Set alarms
 Exec=clockenstein-clocks
 Icon=clockenstein-clocks

@@ -209,7 +209,7 @@ class NotificationAgent:
         open_clocks_button.set_image(Gtk.Image.new_from_icon_name(
             "xsi-alarm-symbolic", Gtk.IconSize.BUTTON
         ))
-        open_clocks_button.set_tooltip_text(_("Open Clocks"))
+        open_clocks_button.set_tooltip_text(_("Open Alarms"))
         open_clocks_button.connect("clicked", self._open_clocks)
         snooze = self._new_snooze_button(window)
         dismiss = Gtk.Button.new_with_label(_("Dismiss"))

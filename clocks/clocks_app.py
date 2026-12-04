@@ -113,7 +113,7 @@ def _get_next_alarm_label(alarms):
 
 class ClocksWindow(Gtk.ApplicationWindow):
     def __init__(self, application, alarms):
-        super().__init__(application=application, title=_("Clocks"))
+        super().__init__(application=application, title=_("Alarms"))
         self.set_default_size(540, 420)
         self.set_icon_name("clockenstein-clocks")
         self.settings = Gio.Settings.new(SETTINGS_SCHEMA)
@@ -721,7 +721,7 @@ def _activate(application):
 def main():
     setproctitle("clockenstein-clocks")
     GLib.set_prgname("org.x.clockenstein.Clocks")
-    GLib.set_application_name(_("Clocks"))
+    GLib.set_application_name(_("Alarms"))
     application = Gtk.Application(application_id="org.x.clockenstein.Clocks")
     application.connect("activate", _activate)
     return application.run(sys.argv)
