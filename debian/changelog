@@ -1,3 +1,12 @@
+clockenstein (2.0.7) adrien; urgency=medium
+
+  * clocks: Fix window not opening when an alarm has no next trigger
+  * clocks: Change name in .desktop file to Alarms
+  * Add Ctrl+Q/W shortcuts to close the apps
+  * l10n: Update POT
+
+ -- Clement Lefebvre <root@linuxmint.com>  Fri, 04 Dec 2026 13:53:07 +0000
+
 clockenstein (2.0.6) adrien; urgency=medium
 
   [ Balló György ]
