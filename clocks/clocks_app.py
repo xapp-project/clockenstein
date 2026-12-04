@@ -116,6 +116,11 @@ class ClocksWindow(Gtk.ApplicationWindow):
         super().__init__(application=application, title=_("Alarms"))
         self.set_default_size(540, 420)
         self.set_icon_name("clockenstein-clocks")
+        accel_group = Gtk.AccelGroup()
+        for key in (Gdk.KEY_q, Gdk.KEY_w):
+            accel_group.connect(key, Gdk.ModifierType.CONTROL_MASK, Gtk.AccelFlags.VISIBLE,
+                                self._on_close_accel)
+        self.add_accel_group(accel_group)
         self.settings = Gio.Settings.new(SETTINGS_SCHEMA)
         self.settings.connect("changed::time-format", lambda *_args: self.refresh())
         self.alarms = alarms
@@ -276,6 +281,10 @@ class ClocksWindow(Gtk.ApplicationWindow):
         if not alarms:
             self.alarm_stack.set_visible_child_name("empty")
         self.show_all()
+
+    def _on_close_accel(self, *_args):
+        self.close()
+        return True
 
     def _alarm_row(self, alarm):
         row = Gtk.ListBoxRow()

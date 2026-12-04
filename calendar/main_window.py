@@ -66,6 +66,11 @@ class MainWindow(Gtk.Window):
         self._daemon_refreshing = False
         self._service_running = {BUS_NAME: False, AGENT_BUS_NAME: False}
         self.connect("delete-event", self._save_window_size)
+        accel_group = Gtk.AccelGroup()
+        for key in (Gdk.KEY_q, Gdk.KEY_w):
+            accel_group.connect(key, Gdk.ModifierType.CONTROL_MASK, Gtk.AccelFlags.VISIBLE,
+                                self._on_close_accel)
+        self.add_accel_group(accel_group)
         self._build_ui()
         # Keep the monitor alive; otherwise it may be garbage-collected.
         self.timezone_monitor = watch_timezone_changes(self.timezone_changed)
@@ -1264,6 +1269,10 @@ class MainWindow(Gtk.Window):
             notify_changed()
             self._refresh(refresh_remote=False)
         dialog.destroy()
+
+    def _on_close_accel(self, *_args):
+        self.close()
+        return True
 
     def _on_key(self, _widget, event):
         modifiers = event.state & Gtk.accelerator_get_default_mod_mask()
