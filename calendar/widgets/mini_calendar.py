@@ -126,7 +126,7 @@ class MiniCalendar(Gtk.Box):
                 dots.queue_draw()
 
     def _show_months(self, _button):
-        values = [(month, capitalize_first(datetime.date(2024, month, 1).strftime("%B")))
+        values = [(month, capitalize_first(datetime.date(2024, month, 1).strftime("%OB")))
                   for month in range(1, 13)]
         self._show_selector(_("Month"), "month", values, self.date.month)
 
@@ -197,7 +197,7 @@ class MiniCalendar(Gtk.Box):
 
     def _render(self):
         self._rendered_today = datetime.date.today()
-        self.month_label.set_text(capitalize_first(self.date.strftime("%B")))
+        self.month_label.set_text(capitalize_first(self.date.strftime("%OB")))
         self.year_label.set_text(str(self.date.year))
         for child in self.weeks_box.get_children():
             self.weeks_box.remove(child)

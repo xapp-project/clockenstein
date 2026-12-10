@@ -281,7 +281,7 @@ class _DayCell(Gtk.EventBox):
 
         show_month = date.day == 1
         self.month_lbl.set_opacity(1 if show_month else 0)
-        self.month_lbl.set_text(date.strftime("%B").upper() if show_month else "")
+        self.month_lbl.set_text(date.strftime("%OB").upper() if show_month else "")
         self.day_lbl.set_text(str(date.day))
 
     def set_selected(self, selected):
