@@ -7,26 +7,28 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-09-23 13:47+0100\n"
-"PO-Revision-Date: 2026-09-24 09:01+0000\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
+"PO-Revision-Date: 2026-12-07 10:24+0000\n"
 "Last-Translator: Isidro Pisa <isidro@pisa.red>\n"
 "Language-Team: Catalan <ca@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.clockenstein.Calendar.desktop.in:2 calendar/calendar_app.py:74
-#: calendar/event_dialog.py:178 calendar/event_dialog.py:185
-#: calendar/main_window.py:35 calendar/main_window.py:193 calendar/store.py:60
-#: calendar/store.py:72 calendar/backends/caldav.py:296
-#: calendar/backends/caldav.py:298
+#: data/org.x.clockenstein.Calendar.desktop.in:2
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
+#: calendar/calendar_app.py:74 calendar/event_dialog.py:183
+#: calendar/event_dialog.py:190 calendar/main_window.py:36
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
 msgid "Calendar"
 msgstr "Calendari"
 
 #: data/org.x.clockenstein.Calendar.desktop.in:3
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:10
 msgid "Manage your events and appointments"
 msgstr "Gestiona els teus events i cites"
 
@@ -37,11 +39,12 @@ msgstr ""
 "d;"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
-#: clocks/clocks_app.py:720
-msgid "Clocks"
-msgstr "Rellotges"
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
+msgstr "Alarmes"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:3
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:10
 msgid "Set alarms"
 msgstr "Poseu alarmes"
 
@@ -49,480 +52,503 @@ msgstr "Poseu alarmes"
 msgid "clock;alarm;wake;"
 msgstr "rellotge;alarma;desperta;"
 
-#: calendar/event_dialog.py:79 clocks/clocks_app.py:418
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:12
+msgid ""
+"Clockenstein Calendar lets you manage multiple calendars. It supports local "
+"calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
+msgstr ""
+"Clockenstein Calendar et permet gestionar diversos calendaris. Admet "
+"calendaris locals, Google Calendar i CalDAV (Nextcloud, Memotoo, etc.)."
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr "Rellotges"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
+msgid ""
+"Clockenstein Clocks lets you create one-off and repeating alarms, each with "
+"its own label and sound. Alarms ring even when the application is closed, "
+"since they are handled by the Clockenstein background service."
+msgstr ""
+"Clockenstein Clocks et permet crear alarmes puntuals i periòdiques, "
+"cadascuna amb la seva pròpia etiqueta i so. Les alarmes sonen també amb "
+"l'aplicació tancada, ja que les gestiona el servei en segon pla de "
+"Clockenstein."
+
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
 msgid "AM"
 msgstr "AM"
 
-#: calendar/event_dialog.py:80 clocks/clocks_app.py:419
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
 msgid "PM"
 msgstr "PM"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "New Event"
 msgstr "Nou event"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "Event Details"
 msgstr "Detalls de l'event"
 
-#: calendar/event_dialog.py:116 calendar/main_window.py:813
-#: calendar/main_window.py:951 calendar/main_window.py:987
-#: calendar/main_window.py:1069 clocks/clocks_app.py:361
-#: clocks/clocks_app.py:499
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: calendar/event_dialog.py:116 calendar/preferences.py:16
+#: calendar/event_dialog.py:121 calendar/preferences.py:16
 msgid "Close"
 msgstr "Tanca"
 
-#: calendar/event_dialog.py:118 clocks/clocks_app.py:363
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
 msgid "Delete"
 msgstr "Suprimeix"
 
-#: calendar/event_dialog.py:123 calendar/main_window.py:813
-#: clocks/clocks_app.py:365
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
 msgid "Save"
 msgstr "Desa"
 
-#: calendar/event_dialog.py:139
+#: calendar/event_dialog.py:144
 msgid "Birthday"
 msgstr "Aniversari"
 
-#: calendar/event_dialog.py:140
+#: calendar/event_dialog.py:145
 msgid "Focus time"
 msgstr "Temps d'enfocament"
 
-#: calendar/event_dialog.py:141
+#: calendar/event_dialog.py:146
 msgid "From Gmail"
 msgstr "Des de Gmail"
 
-#: calendar/event_dialog.py:142
+#: calendar/event_dialog.py:147
 msgid "Out of office"
 msgstr "Fora de l'oficina"
 
-#: calendar/event_dialog.py:143
+#: calendar/event_dialog.py:148
 msgid "Working location"
 msgstr "Lloc de treball"
 
-#: calendar/event_dialog.py:148
+#: calendar/event_dialog.py:153
 #, python-format
 msgid "This type of event (%s) cannot be edited."
 msgstr "Aquest tipus d'event (%s) no es pot editar."
 
-#: calendar/event_dialog.py:172
+#: calendar/event_dialog.py:177
 msgid "Title"
 msgstr "Títol"
 
-#: calendar/event_dialog.py:182 calendar/main_window.py:507
-#: calendar/main_window.py:793
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
 msgid "Local"
 msgstr "Local"
 
-#: calendar/event_dialog.py:206 calendar/views/day_view.py:53
-#: calendar/views/day_view.py:329 calendar/views/week_view.py:61
-#: calendar/views/week_view.py:72
+#: calendar/event_dialog.py:214 calendar/views/day_view.py:53
+#: calendar/views/day_view.py:329 calendar/views/week_view.py:62
+#: calendar/views/week_view.py:73
 msgid "All day"
 msgstr "Tot el dia"
 
-#: calendar/event_dialog.py:212
+#: calendar/event_dialog.py:220
 msgid "Start"
 msgstr "Inici"
 
-#: calendar/event_dialog.py:222
+#: calendar/event_dialog.py:230
 msgid "End"
 msgstr "Final"
 
-#: calendar/event_dialog.py:243
+#: calendar/event_dialog.py:251
 msgid "Location"
 msgstr "Ubicació"
 
-#: calendar/event_dialog.py:246
+#: calendar/event_dialog.py:254
 msgid "Optional"
 msgstr "Opcional"
 
-#: calendar/event_dialog.py:249
+#: calendar/event_dialog.py:257
 msgid "Notes"
 msgstr "Notes"
 
-#: calendar/event_dialog.py:368 calendar/event_dialog.py:465
-#: calendar/main_window.py:482 calendar/backends/google.py:480
-#: calendar/views/day_view.py:328 calendar/views/month_view.py:183
-#: calendar/views/month_view.py:329 calendar/views/month_view.py:344
-#: calendar/views/week_view.py:337
+#: calendar/event_dialog.py:383 calendar/event_dialog.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
+#: calendar/views/day_view.py:328 calendar/views/month_view.py:184
+#: calendar/views/month_view.py:330 calendar/views/month_view.py:345
+#: calendar/views/week_view.py:336
 msgid "Untitled"
 msgstr "Sense títol"
 
-#: calendar/event_dialog.py:399 calendar/backends/google.py:291
+#: calendar/event_dialog.py:414 calendar/backends/google.py:291
 #, python-format
 msgid "The event dates are outside the sync range for %s."
 msgstr "Les dates de l'event són fora del rang de sincronització per a %s"
 
-#: calendar/event_dialog.py:400
+#: calendar/event_dialog.py:415
 msgid "this calendar"
 msgstr "aquest calendari"
 
-#: calendar/event_dialog.py:409
+#: calendar/event_dialog.py:424
 msgid "Saving…"
 msgstr "Desant..."
 
-#: calendar/event_dialog.py:416 calendar/event_dialog.py:453
-#: calendar/event_dialog.py:476 calendar/main_window.py:715
+#: calendar/event_dialog.py:431 calendar/event_dialog.py:468
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
 #, python-format
 msgid "Error: %s"
 msgstr "Error: %s"
 
-#: calendar/event_dialog.py:465
+#: calendar/event_dialog.py:481
 #, python-format
 msgid "Delete '%s'?"
 msgstr "Suprimir «%s»?"
 
-#: calendar/event_dialog.py:467
+#: calendar/event_dialog.py:483
 msgid "This event will be permanently deleted."
 msgstr "Aquest event s'eliminarà definitivament."
 
-#: calendar/main_window.py:146 calendar/main_window.py:1351
+#: calendar/main_window.py:152 calendar/main_window.py:1364
 msgid "Synchronizing online calendars…"
 msgstr "Sincronitzant calendaris en línia…"
 
-#: calendar/main_window.py:148 calendar/main_window.py:1353
+#: calendar/main_window.py:154 calendar/main_window.py:1366
 msgid "Synchronization finished"
 msgstr "Sincronització finalitzada"
 
-#: calendar/main_window.py:154 clocks/clocks_app.py:220
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
 msgid "The daemon is not running."
 msgstr "El servei no s'està executant."
 
-#: calendar/main_window.py:155
+#: calendar/main_window.py:161
 msgid "Synchronization and reminders may be unavailable."
 msgstr ""
 "És possible que la sincronització i els recordatoris no estiguin disponibles."
 
-#: calendar/main_window.py:158 clocks/clocks_app.py:222
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
 msgid "The notification agent is not running."
 msgstr "L'agent de notificacions no s'està executant."
 
-#: calendar/main_window.py:159
+#: calendar/main_window.py:165
 msgid "Reminders may be unavailable."
 msgstr "Pot ser que els recordatoris no estiguin disponibles."
 
-#: calendar/main_window.py:197 calendar/main_window.py:302
-#: calendar/main_window.py:754
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
 msgid "Calendars"
 msgstr "Calendaris"
 
-#: calendar/main_window.py:200 calendar/preferences.py:15
+#: calendar/main_window.py:206 calendar/preferences.py:15
 msgid "Preferences"
 msgstr "Configuració"
 
-#: calendar/main_window.py:204
+#: calendar/main_window.py:210
 msgid "About"
 msgstr "Quant a"
 
-#: calendar/main_window.py:210
+#: calendar/main_window.py:216
 msgid "Main menu"
 msgstr "Menú principal"
 
-#: calendar/main_window.py:220 calendar/main_window.py:447
-#: clocks/clocks_app.py:687
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
 msgid "Today"
 msgstr "Avui"
 
-#: calendar/main_window.py:230 calendar/widgets/mini_calendar.py:130
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
 msgid "Month"
 msgstr "Mes"
 
-#: calendar/main_window.py:230
+#: calendar/main_window.py:236
 msgid "Week"
 msgstr "Setmana"
 
-#: calendar/main_window.py:231
+#: calendar/main_window.py:237
 msgid "Day"
 msgstr "Dia"
 
-#: calendar/main_window.py:239
+#: calendar/main_window.py:245
 msgid "New event (Ctrl+N)"
 msgstr "Nou event (Ctrl+N)"
 
-#: calendar/main_window.py:358
+#: calendar/main_window.py:364
 msgid "A calendar application for Linux desktops"
 msgstr "Una aplicació de calendari per a escriptoris Linux"
 
-#: calendar/main_window.py:382 calendar/main_window.py:1366
+#: calendar/main_window.py:388 calendar/main_window.py:1379
 msgid "Some online calendars are disconnected (read-only)."
 msgstr "Alguns calendaris en línia estan desconnectats (només lectura)."
 
-#: calendar/main_window.py:418
+#: calendar/main_window.py:424
 #, python-format
 msgid "This date is outside the sync range for: %s. Events may be missing."
 msgstr ""
 "Aquesta data està fora de l'interval de sincronització per a: %s. Podrien "
 "faltar events."
 
-#: calendar/main_window.py:448 clocks/clocks_app.py:689
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
 msgid "Tomorrow"
 msgstr "Demà"
 
-#: calendar/main_window.py:449
+#: calendar/main_window.py:455
 msgid "Coming Up"
 msgstr "Pròximament"
 
-#: calendar/main_window.py:459
+#: calendar/main_window.py:465
 msgid "No upcoming events"
 msgstr "No hi ha cap event proper"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Online"
 msgstr "En línia"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Offline, read only"
 msgstr "Sense connexió, només lectura"
 
-#: calendar/main_window.py:521
+#: calendar/main_window.py:528
 msgid "Sync every 2 hours"
 msgstr "Sincronitza cada 2 hores"
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:529
 msgid "Sync every 15 minutes"
 msgstr "Sincronitza cada 15 minuts"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Sync range"
 msgstr "Rang de sincronització"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Status"
 msgstr "Estat"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Reminders"
 msgstr "Recordatoris"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Visible"
 msgstr "Visible"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Actions"
 msgstr "Accions"
 
-#: calendar/main_window.py:564
+#: calendar/main_window.py:571
 #, python-format
 msgid "Disconnect %s"
 msgstr "Desconnecta %s"
 
-#: calendar/main_window.py:572
+#: calendar/main_window.py:579
 msgid "Local calendars"
 msgstr "Calendaris locals"
 
-#: calendar/main_window.py:582
+#: calendar/main_window.py:589
 msgid "My Calendars"
 msgstr "Els meus calendaris"
 
-#: calendar/main_window.py:583
+#: calendar/main_window.py:590
 msgid "Other Calendars"
 msgstr "Altres calendaris"
 
-#: calendar/main_window.py:608
+#: calendar/main_window.py:615
 msgid "Show this calendar"
 msgstr "Mostra aquest calendari"
 
-#: calendar/main_window.py:622
+#: calendar/main_window.py:629
 msgid "Already synchronized less than 5 minutes ago"
 msgstr "Ja sincronitzat fa menys de 5 minuts"
 
-#: calendar/main_window.py:630 calendar/main_window.py:680
-#: calendar/main_window.py:946
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
 msgid "Refresh this calendar"
 msgstr "Actualitza aquest calendari"
 
-#: calendar/main_window.py:651 clocks/clocks_app.py:317
-#: clocks/clocks_app.py:358
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
 msgid "Edit"
 msgstr "Edita"
 
-#: calendar/main_window.py:660 calendar/main_window.py:870
+#: calendar/main_window.py:667 calendar/main_window.py:877
 msgid "Remove"
 msgstr "Suprimeix"
 
-#: calendar/main_window.py:705 calendar/main_window.py:709
+#: calendar/main_window.py:712 calendar/main_window.py:716
 msgid "2 years ahead"
 msgstr "2 anys per endavant"
 
-#: calendar/main_window.py:706
+#: calendar/main_window.py:713
 msgid "1 year ahead"
 msgstr "1 any per endavant"
 
-#: calendar/main_window.py:707
+#: calendar/main_window.py:714
 msgid "3 months ahead"
 msgstr "3 mesos per endavant"
 
-#: calendar/main_window.py:708
+#: calendar/main_window.py:715
 msgid "Too many events"
 msgstr "Massa events"
 
-#: calendar/main_window.py:717
+#: calendar/main_window.py:724
 msgid "Not synchronized"
 msgstr "No sincronitzat"
 
-#: calendar/main_window.py:722
+#: calendar/main_window.py:729
 msgid "just now"
 msgstr "ara mateix"
 
-#: calendar/main_window.py:725
+#: calendar/main_window.py:732
 msgid "1 minute ago"
 msgstr "fa 1 minut"
 
-#: calendar/main_window.py:726
+#: calendar/main_window.py:733
 #, python-format
 msgid "%d minutes ago"
 msgstr "fa %d minuts"
 
-#: calendar/main_window.py:729
+#: calendar/main_window.py:736
 msgid "1 hour ago"
 msgstr "fa 1 hora"
 
-#: calendar/main_window.py:730
+#: calendar/main_window.py:737
 #, python-format
 msgid "%d hours ago"
 msgstr "fa %d hores"
 
-#: calendar/main_window.py:733
+#: calendar/main_window.py:740
 msgid "1 day ago"
 msgstr "fa 1 dia"
 
-#: calendar/main_window.py:734
+#: calendar/main_window.py:741
 #, python-format
 msgid "%d days ago"
 msgstr "fa %d dies"
 
-#: calendar/main_window.py:735
+#: calendar/main_window.py:742
 #, python-format
 msgid "Last sync: %s"
 msgstr "Última sincronització: %s"
 
-#: calendar/main_window.py:736
+#: calendar/main_window.py:743
 msgid "Not synced yet"
 msgstr "No sincronitzat encara"
 
-#: calendar/main_window.py:755
+#: calendar/main_window.py:762
 msgid "Add a New Calendar…"
 msgstr "Afegeix un calendari nou..."
 
-#: calendar/main_window.py:795
+#: calendar/main_window.py:802
 msgid "CalDAV (Nextcloud, Memotoo, etc.)"
 msgstr "CalDAV (Nextcloud, Memotoo, etc.)"
 
-#: calendar/main_window.py:812
+#: calendar/main_window.py:819
 msgid "Edit Calendar"
 msgstr "Edita el calendari"
 
-#: calendar/main_window.py:821 calendar/main_window.py:960
-#: clocks/clocks_app.py:382
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
 msgid "Name"
 msgstr "Nom"
 
-#: calendar/main_window.py:827 calendar/main_window.py:962
+#: calendar/main_window.py:834 calendar/main_window.py:969
 msgid "Color"
 msgstr "Color"
 
-#: calendar/main_window.py:861 calendar/store.py:77
+#: calendar/main_window.py:868 calendar/store.py:77
 msgid "At least one local calendar is required"
 msgstr "Cal com a mínim un calendari local"
 
-#: calendar/main_window.py:868
+#: calendar/main_window.py:875
 #, python-format
 msgid "Remove %s?"
 msgstr "Eliminar %s?"
 
-#: calendar/main_window.py:871
+#: calendar/main_window.py:878
 msgid "All the events from this calendar will be permanently removed."
 msgstr "Tots els events d'aquest calendari s'eliminaran permanentment."
 
-#: calendar/main_window.py:890 calendar/main_window.py:925
+#: calendar/main_window.py:897 calendar/main_window.py:932
 #, python-format
 msgid "Refresh requested for %s…"
 msgstr "Sol·licitada actualització per a %s..."
 
-#: calendar/main_window.py:907
+#: calendar/main_window.py:914
 msgid "Remind me about events in this calendar"
 msgstr "Recorda'm els events d'aquest calendari"
 
-#: calendar/main_window.py:924
+#: calendar/main_window.py:931
 msgid "Refresh requested"
 msgstr "Actualització sol·licitada"
 
-#: calendar/main_window.py:947
+#: calendar/main_window.py:954
 #, python-format
 msgid "Could not request refresh: %s"
 msgstr "No s'ha pogut sol·licitar l'actualització: %s"
 
-#: calendar/main_window.py:950
+#: calendar/main_window.py:957
 msgid "New Calendar"
 msgstr "Calendari nou"
 
-#: calendar/main_window.py:951
+#: calendar/main_window.py:958
 msgid "Create"
 msgstr "Crea"
 
-#: calendar/main_window.py:981
+#: calendar/main_window.py:988
 msgid "No Google accounts were found in Online Accounts."
 msgstr "No s'han trobat comptes de Google a Comptes en línia."
 
-#: calendar/main_window.py:986
+#: calendar/main_window.py:993
 msgid "Google Account"
 msgstr "Compte de Google"
 
-#: calendar/main_window.py:988 calendar/main_window.py:1069
+#: calendar/main_window.py:995 calendar/main_window.py:1076
 msgid "Connect"
 msgstr "Connecta"
 
-#: calendar/main_window.py:993
+#: calendar/main_window.py:1000
 msgid "Choose an account"
 msgstr "Trieu un compte"
 
-#: calendar/main_window.py:1007 calendar/main_window.py:1011
-#: calendar/main_window.py:1088
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
 msgid "Connecting…"
 msgstr "Connectant…"
 
-#: calendar/main_window.py:1023 calendar/main_window.py:1101
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
 msgid "Requesting initial synchronization…"
 msgstr "Sol·licitant la sincronització inicial…"
 
-#: calendar/main_window.py:1040
+#: calendar/main_window.py:1047
 msgid "Could not connect the Google account"
 msgstr "No s'ha pogut connectar el compte de Google"
 
-#: calendar/main_window.py:1056
+#: calendar/main_window.py:1063
 msgid "Could not connect to the CalDAV server"
 msgstr "No s'ha pogut connectar amb el servidor CalDAV"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Server URL"
 msgstr "URL del servidor"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Username"
 msgstr "Nom d'usuari"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Password"
 msgstr "Contrasenya"
 
-#: calendar/main_window.py:1112
+#: calendar/main_window.py:1119
 #, python-format
 msgid "Disconnect %s?"
 msgstr "Desconnectar %s?"
 
-#: calendar/main_window.py:1115
+#: calendar/main_window.py:1122
 msgid ""
 "This online calendar will be disconnected and removed from the application."
 msgstr ""
 "Aquest calendari en línia es desconnectarà i s'eliminarà de l'aplicació."
 
-#: calendar/main_window.py:1313
+#: calendar/main_window.py:1326
 msgid "Connecting to online calendars…"
 msgstr "Connectant a calendaris en línia…"
 
@@ -559,40 +585,40 @@ msgstr "Personal"
 msgid "Unknown event %s"
 msgstr "Event desconegut %s"
 
-#: calendar/backends/caldav.py:58
+#: calendar/backends/caldav.py:61
 msgid "A username and password are required"
 msgstr "Es requereix usuari i contrasenya"
 
-#: calendar/backends/caldav.py:60
+#: calendar/backends/caldav.py:63
 msgid "Contacting CalDAV server…"
 msgstr "Contactant servidor CalDAV..."
 
-#: calendar/backends/caldav.py:96 calendar/backends/caldav.py:204
+#: calendar/backends/caldav.py:99 calendar/backends/caldav.py:207
 msgid "Password not found in the keyring"
 msgstr "No s'ha trobat la contrasenya al clauer"
 
-#: calendar/backends/caldav.py:166
+#: calendar/backends/caldav.py:169
 msgid "The event has no CalDAV resource URL"
 msgstr "L'event no té cap URL de recurs CalDAV"
 
-#: calendar/backends/caldav.py:215
+#: calendar/backends/caldav.py:218
 msgid "This CalDAV account is offline. It is now read-only."
 msgstr "Aquest compte de CalDAV està fora de línia. Ara és de només lectura."
 
-#: calendar/backends/caldav.py:274
+#: calendar/backends/caldav.py:283
 #, python-format
 msgid "Calendar CalDAV password for %s"
 msgstr "Contrasenya de CalDAV del calendari per a %s"
 
-#: calendar/backends/caldav.py:276
+#: calendar/backends/caldav.py:285
 msgid "Could not save the password in the keyring"
 msgstr "No s'ha pogut desar la contrasenya al clauer"
 
-#: calendar/backends/caldav.py:320
+#: calendar/backends/caldav.py:327
 msgid "A server URL is required"
 msgstr "Cal una URL del servidor"
 
-#: calendar/backends/caldav.py:324
+#: calendar/backends/caldav.py:331
 msgid "CalDAV server URLs must use HTTP or HTTPS"
 msgstr "Les URL de servidors CalDAV han de ser HTTP o HTTPS"
 
@@ -650,12 +676,12 @@ msgstr "Els comptes en línia no han retornat cap testimoni d'accés"
 msgid "Could not obtain Google authorization: %s"
 msgstr "No s'ha pogut obtenir l'autorització de Google: %s"
 
-#: calendar/views/month_view.py:263
+#: calendar/views/month_view.py:264
 #, python-format
 msgid "+%d more"
 msgstr "+%d más"
 
-#: calendar/widgets/mini_calendar.py:136
+#: calendar/widgets/mini_calendar.py:137
 msgid "Year"
 msgstr "Any"
 
@@ -678,97 +704,93 @@ msgstr[1] "%d minuts"
 msgid "Alarm in %s"
 msgstr "Alarma en %s"
 
-#: clocks/clocks_app.py:131
-msgid "Alarms"
-msgstr "Alarmes"
-
-#: clocks/clocks_app.py:133
+#: clocks/clocks_app.py:138
 msgid "Add"
 msgstr "Afegeix"
 
-#: clocks/clocks_app.py:150
+#: clocks/clocks_app.py:155
 msgid "No alarms are set"
 msgstr "No hi ha alarmes configurades"
 
-#: clocks/clocks_app.py:226
+#: clocks/clocks_app.py:231
 msgid "Alarms will not ring."
 msgstr "Les alarmes no sonaran."
 
-#: clocks/clocks_app.py:249
+#: clocks/clocks_app.py:254
 #, python-format
 msgid "Could not load alarms: %s"
 msgstr "No s'han pogut carregar les alarmes: %s"
 
-#: clocks/clocks_app.py:297 agent/agent.py:98 agent/agent.py:192
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
 msgid "Alarm"
 msgstr "Alarma"
 
-#: clocks/clocks_app.py:333
+#: clocks/clocks_app.py:346
 msgid "Could not update alarm"
 msgstr "No s'ha pogut actualitzar l'alarma"
 
-#: clocks/clocks_app.py:358
+#: clocks/clocks_app.py:371
 msgid "New Alarm"
 msgstr "Alarma nova"
 
-#: clocks/clocks_app.py:408
+#: clocks/clocks_app.py:421
 msgid "Time"
 msgstr "Hora"
 
-#: clocks/clocks_app.py:448 clocks/clocks_app.py:558
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
 #, python-format
 msgid "Every %s"
 msgstr "Cada %s"
 
-#: clocks/clocks_app.py:459
+#: clocks/clocks_app.py:472
 msgid "Choose a date"
 msgstr "Trieu una data"
 
-#: clocks/clocks_app.py:470
+#: clocks/clocks_app.py:483
 msgid "Clear date"
 msgstr "Esborra la data"
 
-#: clocks/clocks_app.py:488
+#: clocks/clocks_app.py:501
 msgid "Audio files"
 msgstr "Fitxers d'àudio"
 
-#: clocks/clocks_app.py:496
+#: clocks/clocks_app.py:509
 msgid "Choose a sound"
 msgstr "Trieu un so"
 
-#: clocks/clocks_app.py:500
+#: clocks/clocks_app.py:513
 msgid "Select"
 msgstr "Selecciona"
 
-#: clocks/clocks_app.py:512
+#: clocks/clocks_app.py:525
 msgid "Play selected sound"
 msgstr "Reprodueix el so seleccionat"
 
-#: clocks/clocks_app.py:518
+#: clocks/clocks_app.py:531
 msgid "Seconds between sounds"
 msgstr "Segons entre sons"
 
-#: clocks/clocks_app.py:519
+#: clocks/clocks_app.py:532
 msgid "seconds"
 msgstr "segons"
 
-#: clocks/clocks_app.py:537
+#: clocks/clocks_app.py:550
 msgid "Sound"
 msgstr "So"
 
-#: clocks/clocks_app.py:556 clocks/clocks_app.py:660
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
 msgid "Every day"
 msgstr "Cada dia"
 
-#: clocks/clocks_app.py:639
+#: clocks/clocks_app.py:652
 msgid "Could not delete alarm"
 msgstr "No s'ha pogut eliminar l'alarma"
 
-#: clocks/clocks_app.py:640
+#: clocks/clocks_app.py:653
 msgid "Could not save alarm"
 msgstr "No s'ha pogut desar l'alarma"
 
-#: clocks/clocks_app.py:707
+#: clocks/clocks_app.py:720
 msgid "Could not open alarm database"
 msgstr "No s'ha pogut obrir la base de dades d'alarmes"
 
@@ -785,8 +807,8 @@ msgid "Snooze"
 msgstr "Posposa"
 
 #: agent/agent.py:212
-msgid "Open Clocks"
-msgstr "Obre els rellotges"
+msgid "Open Alarms"
+msgstr "Obre les alarmes"
 
 #: agent/agent.py:215 agent/agent.py:285
 msgid "Dismiss"
@@ -814,30 +836,30 @@ msgid_plural "This event started %d minutes ago"
 msgstr[0] "Aquest event ha començat fa %d minut"
 msgstr[1] "Aquest event ha començat fa %d minuts"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "MON"
 msgstr "DL"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "TUE"
 msgstr "DM"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "WED"
 msgstr "DX"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "THU"
 msgstr "DJ"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "FRI"
 msgstr "DV"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SAT"
 msgstr "DS"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SUN"
 msgstr "DG"

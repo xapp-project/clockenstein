@@ -7,27 +7,29 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-09-23 13:47+0100\n"
-"PO-Revision-Date: 2026-11-18 04:57+0000\n"
-"Last-Translator: Mykola Tkach <chistomov@gmail.com>\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
+"PO-Revision-Date: 2026-12-07 11:32+0000\n"
+"Last-Translator: Rostyslav Haitkulov <Unknown>\n"
 "Language-Team: Ukrainian <uk@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.clockenstein.Calendar.desktop.in:2 calendar/calendar_app.py:74
-#: calendar/event_dialog.py:178 calendar/event_dialog.py:185
-#: calendar/main_window.py:35 calendar/main_window.py:193 calendar/store.py:60
-#: calendar/store.py:72 calendar/backends/caldav.py:296
-#: calendar/backends/caldav.py:298
+#: data/org.x.clockenstein.Calendar.desktop.in:2
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
+#: calendar/calendar_app.py:74 calendar/event_dialog.py:183
+#: calendar/event_dialog.py:190 calendar/main_window.py:36
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
 msgid "Calendar"
 msgstr "Календар"
 
 #: data/org.x.clockenstein.Calendar.desktop.in:3
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:10
 msgid "Manage your events and appointments"
 msgstr "Керуйте своїми подіями та зустрічами"
 
@@ -36,11 +38,12 @@ msgid "calendar;event;appointment;Google;CalDAV;Nextcloud;"
 msgstr "календар;подія;зустріч;Google;CalDAV;Nextcloud;"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
-#: clocks/clocks_app.py:720
-msgid "Clocks"
-msgstr "Годинники"
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
+msgstr "Будильники"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:3
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:10
 msgid "Set alarms"
 msgstr "Встановити будильники"
 
@@ -48,478 +51,501 @@ msgstr "Встановити будильники"
 msgid "clock;alarm;wake;"
 msgstr "годинник;будильник;пробудження;"
 
-#: calendar/event_dialog.py:79 clocks/clocks_app.py:418
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:12
+msgid ""
+"Clockenstein Calendar lets you manage multiple calendars. It supports local "
+"calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
+msgstr ""
+"Календар Clockenstein дозволяє керувати кількома календарями. Він підтримує "
+"локальні календарі, календарі Google та CalDAV (Nextcloud, Memotoo тощо)."
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr "Годинники"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
+msgid ""
+"Clockenstein Clocks lets you create one-off and repeating alarms, each with "
+"its own label and sound. Alarms ring even when the application is closed, "
+"since they are handled by the Clockenstein background service."
+msgstr ""
+"Годинник Clockenstein дозволяє створювати одноразові та періодичні "
+"будильники, кожен із яких має власну мітку та звук. Будильники спрацьовують "
+"навіть тоді, коли додаток закрито, оскільки їх обробляє фонова служба "
+"Clockenstein."
+
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
 msgid "AM"
 msgstr "AM"
 
-#: calendar/event_dialog.py:80 clocks/clocks_app.py:419
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
 msgid "PM"
 msgstr "PM"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "New Event"
 msgstr "Нова подія"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "Event Details"
 msgstr "Подробиці події"
 
-#: calendar/event_dialog.py:116 calendar/main_window.py:813
-#: calendar/main_window.py:951 calendar/main_window.py:987
-#: calendar/main_window.py:1069 clocks/clocks_app.py:361
-#: clocks/clocks_app.py:499
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: calendar/event_dialog.py:116 calendar/preferences.py:16
+#: calendar/event_dialog.py:121 calendar/preferences.py:16
 msgid "Close"
 msgstr "Закрити"
 
-#: calendar/event_dialog.py:118 clocks/clocks_app.py:363
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
 msgid "Delete"
 msgstr "Видалити"
 
-#: calendar/event_dialog.py:123 calendar/main_window.py:813
-#: clocks/clocks_app.py:365
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
 msgid "Save"
 msgstr "Зберегти"
 
-#: calendar/event_dialog.py:139
+#: calendar/event_dialog.py:144
 msgid "Birthday"
 msgstr "День народження"
 
-#: calendar/event_dialog.py:140
+#: calendar/event_dialog.py:145
 msgid "Focus time"
 msgstr "Час зосередження"
 
-#: calendar/event_dialog.py:141
+#: calendar/event_dialog.py:146
 msgid "From Gmail"
 msgstr "З Gmail"
 
-#: calendar/event_dialog.py:142
+#: calendar/event_dialog.py:147
 msgid "Out of office"
 msgstr "Не на місці"
 
-#: calendar/event_dialog.py:143
+#: calendar/event_dialog.py:148
 msgid "Working location"
 msgstr "Місце роботи"
 
-#: calendar/event_dialog.py:148
+#: calendar/event_dialog.py:153
 #, python-format
 msgid "This type of event (%s) cannot be edited."
 msgstr "Цей тип події (%s) не можна редагувати."
 
-#: calendar/event_dialog.py:172
+#: calendar/event_dialog.py:177
 msgid "Title"
 msgstr "Заголовок"
 
-#: calendar/event_dialog.py:182 calendar/main_window.py:507
-#: calendar/main_window.py:793
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
 msgid "Local"
 msgstr "Локально"
 
-#: calendar/event_dialog.py:206 calendar/views/day_view.py:53
-#: calendar/views/day_view.py:329 calendar/views/week_view.py:61
-#: calendar/views/week_view.py:72
+#: calendar/event_dialog.py:214 calendar/views/day_view.py:53
+#: calendar/views/day_view.py:329 calendar/views/week_view.py:62
+#: calendar/views/week_view.py:73
 msgid "All day"
 msgstr "Увесь день"
 
-#: calendar/event_dialog.py:212
+#: calendar/event_dialog.py:220
 msgid "Start"
 msgstr "Початок"
 
-#: calendar/event_dialog.py:222
+#: calendar/event_dialog.py:230
 msgid "End"
 msgstr "Кінець"
 
-#: calendar/event_dialog.py:243
+#: calendar/event_dialog.py:251
 msgid "Location"
 msgstr "Локація"
 
-#: calendar/event_dialog.py:246
+#: calendar/event_dialog.py:254
 msgid "Optional"
 msgstr "Додатково"
 
-#: calendar/event_dialog.py:249
+#: calendar/event_dialog.py:257
 msgid "Notes"
 msgstr "Примітки"
 
-#: calendar/event_dialog.py:368 calendar/event_dialog.py:465
-#: calendar/main_window.py:482 calendar/backends/google.py:480
-#: calendar/views/day_view.py:328 calendar/views/month_view.py:183
-#: calendar/views/month_view.py:329 calendar/views/month_view.py:344
-#: calendar/views/week_view.py:337
+#: calendar/event_dialog.py:383 calendar/event_dialog.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
+#: calendar/views/day_view.py:328 calendar/views/month_view.py:184
+#: calendar/views/month_view.py:330 calendar/views/month_view.py:345
+#: calendar/views/week_view.py:336
 msgid "Untitled"
 msgstr "Без назви"
 
-#: calendar/event_dialog.py:399 calendar/backends/google.py:291
+#: calendar/event_dialog.py:414 calendar/backends/google.py:291
 #, python-format
 msgid "The event dates are outside the sync range for %s."
 msgstr "Дати події виходять за межі діапазону синхронізації для %s."
 
-#: calendar/event_dialog.py:400
+#: calendar/event_dialog.py:415
 msgid "this calendar"
 msgstr "цей календар"
 
-#: calendar/event_dialog.py:409
+#: calendar/event_dialog.py:424
 msgid "Saving…"
 msgstr "Зберігання…"
 
-#: calendar/event_dialog.py:416 calendar/event_dialog.py:453
-#: calendar/event_dialog.py:476 calendar/main_window.py:715
+#: calendar/event_dialog.py:431 calendar/event_dialog.py:468
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
 #, python-format
 msgid "Error: %s"
 msgstr "Помилка: %s"
 
-#: calendar/event_dialog.py:465
+#: calendar/event_dialog.py:481
 #, python-format
 msgid "Delete '%s'?"
 msgstr "Видалити '%s'?"
 
-#: calendar/event_dialog.py:467
+#: calendar/event_dialog.py:483
 msgid "This event will be permanently deleted."
 msgstr "Цю подію буде видалено безповоротньо."
 
-#: calendar/main_window.py:146 calendar/main_window.py:1351
+#: calendar/main_window.py:152 calendar/main_window.py:1364
 msgid "Synchronizing online calendars…"
 msgstr "Синхронізація онлайн-календарів…"
 
-#: calendar/main_window.py:148 calendar/main_window.py:1353
+#: calendar/main_window.py:154 calendar/main_window.py:1366
 msgid "Synchronization finished"
 msgstr "Синхронізацію завершено"
 
-#: calendar/main_window.py:154 clocks/clocks_app.py:220
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
 msgid "The daemon is not running."
 msgstr "Демон не запущено."
 
-#: calendar/main_window.py:155
+#: calendar/main_window.py:161
 msgid "Synchronization and reminders may be unavailable."
 msgstr "Функції синхронізації та нагадувань можуть бути недоступними."
 
-#: calendar/main_window.py:158 clocks/clocks_app.py:222
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
 msgid "The notification agent is not running."
 msgstr "Агент сповіщень не запущено."
 
-#: calendar/main_window.py:159
+#: calendar/main_window.py:165
 msgid "Reminders may be unavailable."
 msgstr "Нагадування можуть бути недоступними."
 
-#: calendar/main_window.py:197 calendar/main_window.py:302
-#: calendar/main_window.py:754
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
 msgid "Calendars"
 msgstr "Календарі"
 
-#: calendar/main_window.py:200 calendar/preferences.py:15
+#: calendar/main_window.py:206 calendar/preferences.py:15
 msgid "Preferences"
 msgstr "Налаштування"
 
-#: calendar/main_window.py:204
+#: calendar/main_window.py:210
 msgid "About"
 msgstr "Про програму"
 
-#: calendar/main_window.py:210
+#: calendar/main_window.py:216
 msgid "Main menu"
 msgstr "Головне меню"
 
-#: calendar/main_window.py:220 calendar/main_window.py:447
-#: clocks/clocks_app.py:687
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
 msgid "Today"
 msgstr "Нині"
 
-#: calendar/main_window.py:230 calendar/widgets/mini_calendar.py:130
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
 msgid "Month"
 msgstr "Місяць"
 
-#: calendar/main_window.py:230
+#: calendar/main_window.py:236
 msgid "Week"
 msgstr "Тиждень"
 
-#: calendar/main_window.py:231
+#: calendar/main_window.py:237
 msgid "Day"
 msgstr "День"
 
-#: calendar/main_window.py:239
+#: calendar/main_window.py:245
 msgid "New event (Ctrl+N)"
 msgstr "Нова подія (Ctrl+N)"
 
-#: calendar/main_window.py:358
+#: calendar/main_window.py:364
 msgid "A calendar application for Linux desktops"
 msgstr "Календар для Linux стільниць"
 
-#: calendar/main_window.py:382 calendar/main_window.py:1366
+#: calendar/main_window.py:388 calendar/main_window.py:1379
 msgid "Some online calendars are disconnected (read-only)."
 msgstr "Деякі онлайн-календарі від'єднано (лише для перегляду)."
 
-#: calendar/main_window.py:418
+#: calendar/main_window.py:424
 #, python-format
 msgid "This date is outside the sync range for: %s. Events may be missing."
 msgstr ""
 "Ця дата виходить за межі діапазону синхронізації для: %s. Деякі події можуть "
 "бути відсутні."
 
-#: calendar/main_window.py:448 clocks/clocks_app.py:689
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
 msgid "Tomorrow"
 msgstr "Завтра"
 
-#: calendar/main_window.py:449
+#: calendar/main_window.py:455
 msgid "Coming Up"
 msgstr "Найближчим часом"
 
-#: calendar/main_window.py:459
+#: calendar/main_window.py:465
 msgid "No upcoming events"
 msgstr "Наразі немає запланованих подій"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Online"
 msgstr "Онлайн"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Offline, read only"
 msgstr "Оффлайн, тільки для читання"
 
-#: calendar/main_window.py:521
+#: calendar/main_window.py:528
 msgid "Sync every 2 hours"
 msgstr "Синхронізувати кожні 2 години"
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:529
 msgid "Sync every 15 minutes"
 msgstr "Синхронізувати кожних 15 хвилин"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Sync range"
 msgstr "Діапазон синхронізації"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Status"
 msgstr "Стан"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Reminders"
 msgstr "Нагадування"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Visible"
 msgstr "Видимий"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Actions"
 msgstr "Дії"
 
-#: calendar/main_window.py:564
+#: calendar/main_window.py:571
 #, python-format
 msgid "Disconnect %s"
 msgstr "Від'єднати %s"
 
-#: calendar/main_window.py:572
+#: calendar/main_window.py:579
 msgid "Local calendars"
 msgstr "Локальні календарі"
 
-#: calendar/main_window.py:582
+#: calendar/main_window.py:589
 msgid "My Calendars"
 msgstr "Мої Календарі"
 
-#: calendar/main_window.py:583
+#: calendar/main_window.py:590
 msgid "Other Calendars"
 msgstr "Інші календарі"
 
-#: calendar/main_window.py:608
+#: calendar/main_window.py:615
 msgid "Show this calendar"
 msgstr "Показати цей календар"
 
-#: calendar/main_window.py:622
+#: calendar/main_window.py:629
 msgid "Already synchronized less than 5 minutes ago"
 msgstr "Синхронізовано менш ніж 5 хвилин тому"
 
-#: calendar/main_window.py:630 calendar/main_window.py:680
-#: calendar/main_window.py:946
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
 msgid "Refresh this calendar"
 msgstr "Оновити цей календар"
 
-#: calendar/main_window.py:651 clocks/clocks_app.py:317
-#: clocks/clocks_app.py:358
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
 msgid "Edit"
 msgstr "Змінити"
 
-#: calendar/main_window.py:660 calendar/main_window.py:870
+#: calendar/main_window.py:667 calendar/main_window.py:877
 msgid "Remove"
 msgstr "Видалити"
 
-#: calendar/main_window.py:705 calendar/main_window.py:709
+#: calendar/main_window.py:712 calendar/main_window.py:716
 msgid "2 years ahead"
 msgstr "на 2 роки вперед"
 
-#: calendar/main_window.py:706
+#: calendar/main_window.py:713
 msgid "1 year ahead"
 msgstr "на 1 рік вперед"
 
-#: calendar/main_window.py:707
+#: calendar/main_window.py:714
 msgid "3 months ahead"
 msgstr "на 3 місяці вперед"
 
-#: calendar/main_window.py:708
+#: calendar/main_window.py:715
 msgid "Too many events"
 msgstr "Надто багато подій"
 
-#: calendar/main_window.py:717
+#: calendar/main_window.py:724
 msgid "Not synchronized"
 msgstr "Не синхронізовано"
 
-#: calendar/main_window.py:722
+#: calendar/main_window.py:729
 msgid "just now"
 msgstr "щойно"
 
-#: calendar/main_window.py:725
+#: calendar/main_window.py:732
 msgid "1 minute ago"
 msgstr "хвилину тому"
 
-#: calendar/main_window.py:726
+#: calendar/main_window.py:733
 #, python-format
 msgid "%d minutes ago"
 msgstr "%d хвилин тому"
 
-#: calendar/main_window.py:729
+#: calendar/main_window.py:736
 msgid "1 hour ago"
 msgstr "1 годину тому"
 
-#: calendar/main_window.py:730
+#: calendar/main_window.py:737
 #, python-format
 msgid "%d hours ago"
 msgstr "%d годин тому"
 
-#: calendar/main_window.py:733
+#: calendar/main_window.py:740
 msgid "1 day ago"
 msgstr "1 день тому"
 
-#: calendar/main_window.py:734
+#: calendar/main_window.py:741
 #, python-format
 msgid "%d days ago"
 msgstr "%d днів тому"
 
-#: calendar/main_window.py:735
+#: calendar/main_window.py:742
 #, python-format
 msgid "Last sync: %s"
 msgstr "Востаннє синхронізовано: %s"
 
-#: calendar/main_window.py:736
+#: calendar/main_window.py:743
 msgid "Not synced yet"
 msgstr "Ще не синхронізовано"
 
-#: calendar/main_window.py:755
+#: calendar/main_window.py:762
 msgid "Add a New Calendar…"
 msgstr "Додати новий Календар..."
 
-#: calendar/main_window.py:795
+#: calendar/main_window.py:802
 msgid "CalDAV (Nextcloud, Memotoo, etc.)"
 msgstr "CalDAV (Nextcloud, Memotoo, тощо.)"
 
-#: calendar/main_window.py:812
+#: calendar/main_window.py:819
 msgid "Edit Calendar"
 msgstr "Редагувати Календар"
 
-#: calendar/main_window.py:821 calendar/main_window.py:960
-#: clocks/clocks_app.py:382
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
 msgid "Name"
 msgstr "Ім’я"
 
-#: calendar/main_window.py:827 calendar/main_window.py:962
+#: calendar/main_window.py:834 calendar/main_window.py:969
 msgid "Color"
 msgstr "Колір"
 
-#: calendar/main_window.py:861 calendar/store.py:77
+#: calendar/main_window.py:868 calendar/store.py:77
 msgid "At least one local calendar is required"
 msgstr "Потрібен принаймні один локальний календар"
 
-#: calendar/main_window.py:868
+#: calendar/main_window.py:875
 #, python-format
 msgid "Remove %s?"
 msgstr "Видалити %s?"
 
-#: calendar/main_window.py:871
+#: calendar/main_window.py:878
 msgid "All the events from this calendar will be permanently removed."
 msgstr "Усі події з цього календаря будуть безповоротно видалені."
 
-#: calendar/main_window.py:890 calendar/main_window.py:925
+#: calendar/main_window.py:897 calendar/main_window.py:932
 #, python-format
 msgid "Refresh requested for %s…"
 msgstr "Запит на оновлення для %s…"
 
-#: calendar/main_window.py:907
+#: calendar/main_window.py:914
 msgid "Remind me about events in this calendar"
 msgstr "Нагадувати мені про події в цьому календарі"
 
-#: calendar/main_window.py:924
+#: calendar/main_window.py:931
 msgid "Refresh requested"
 msgstr "Запит на оновлення"
 
-#: calendar/main_window.py:947
+#: calendar/main_window.py:954
 #, python-format
 msgid "Could not request refresh: %s"
 msgstr "Не вдалося виконати запит на оновлення: %s"
 
-#: calendar/main_window.py:950
+#: calendar/main_window.py:957
 msgid "New Calendar"
 msgstr "Новий Календар"
 
-#: calendar/main_window.py:951
+#: calendar/main_window.py:958
 msgid "Create"
 msgstr "Створити"
 
-#: calendar/main_window.py:981
+#: calendar/main_window.py:988
 msgid "No Google accounts were found in Online Accounts."
 msgstr "В облікових записах, не знайдено жодного облікового запису Google."
 
-#: calendar/main_window.py:986
+#: calendar/main_window.py:993
 msgid "Google Account"
 msgstr "Обліковий запис Google"
 
-#: calendar/main_window.py:988 calendar/main_window.py:1069
+#: calendar/main_window.py:995 calendar/main_window.py:1076
 msgid "Connect"
 msgstr "З'єднання"
 
-#: calendar/main_window.py:993
+#: calendar/main_window.py:1000
 msgid "Choose an account"
 msgstr "Виберіть обліковий запис"
 
-#: calendar/main_window.py:1007 calendar/main_window.py:1011
-#: calendar/main_window.py:1088
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
 msgid "Connecting…"
 msgstr "З'єднання…"
 
-#: calendar/main_window.py:1023 calendar/main_window.py:1101
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
 msgid "Requesting initial synchronization…"
 msgstr "Виконується початкова синхронізація…"
 
-#: calendar/main_window.py:1040
+#: calendar/main_window.py:1047
 msgid "Could not connect the Google account"
 msgstr "Не вдалось підключитись до облікового запису Google"
 
-#: calendar/main_window.py:1056
+#: calendar/main_window.py:1063
 msgid "Could not connect to the CalDAV server"
 msgstr "Не вдалось з’єднатись з сервером CalDAV"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Server URL"
 msgstr "URL сервера"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Username"
 msgstr "Ім'я користувача"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Password"
 msgstr "Пароль"
 
-#: calendar/main_window.py:1112
+#: calendar/main_window.py:1119
 #, python-format
 msgid "Disconnect %s?"
 msgstr "Від'єднати %s?"
 
-#: calendar/main_window.py:1115
+#: calendar/main_window.py:1122
 msgid ""
 "This online calendar will be disconnected and removed from the application."
 msgstr "Цей онлайн-календар буде відключено та видалено з програми."
 
-#: calendar/main_window.py:1313
+#: calendar/main_window.py:1326
 msgid "Connecting to online calendars…"
 msgstr "Підключення до онлайн-календарів…"
 
@@ -556,41 +582,41 @@ msgstr "Особисте"
 msgid "Unknown event %s"
 msgstr "Невідома подія %s"
 
-#: calendar/backends/caldav.py:58
+#: calendar/backends/caldav.py:61
 msgid "A username and password are required"
 msgstr "Необхідно ввести ім’я користувача та пароль"
 
-#: calendar/backends/caldav.py:60
+#: calendar/backends/caldav.py:63
 msgid "Contacting CalDAV server…"
 msgstr "Підключення до сервера CalDAV…"
 
-#: calendar/backends/caldav.py:96 calendar/backends/caldav.py:204
+#: calendar/backends/caldav.py:99 calendar/backends/caldav.py:207
 msgid "Password not found in the keyring"
 msgstr "Пароль не знайдено у в'язці ключів"
 
-#: calendar/backends/caldav.py:166
+#: calendar/backends/caldav.py:169
 msgid "The event has no CalDAV resource URL"
 msgstr "У події немає URL ресурсу CalDAV"
 
-#: calendar/backends/caldav.py:215
+#: calendar/backends/caldav.py:218
 msgid "This CalDAV account is offline. It is now read-only."
 msgstr ""
 "Цей обліковий запис CalDAV офлайн. Зараз він доступний тільки для читання."
 
-#: calendar/backends/caldav.py:274
+#: calendar/backends/caldav.py:283
 #, python-format
 msgid "Calendar CalDAV password for %s"
 msgstr "Пароль календаря CalDAV для %s"
 
-#: calendar/backends/caldav.py:276
+#: calendar/backends/caldav.py:285
 msgid "Could not save the password in the keyring"
 msgstr "Не вдалося зберегти пароль у в'язці ключів"
 
-#: calendar/backends/caldav.py:320
+#: calendar/backends/caldav.py:327
 msgid "A server URL is required"
 msgstr "Необхідно вказати URL сервера"
 
-#: calendar/backends/caldav.py:324
+#: calendar/backends/caldav.py:331
 msgid "CalDAV server URLs must use HTTP or HTTPS"
 msgstr "URL сервера CalDAV повинні використовувати протоколи HTTP чи HTTPS"
 
@@ -648,12 +674,12 @@ msgstr "Облікові записи не повернули токен дос�
 msgid "Could not obtain Google authorization: %s"
 msgstr "Не вдалося отримати авторизацію від Google: %s"
 
-#: calendar/views/month_view.py:263
+#: calendar/views/month_view.py:264
 #, python-format
 msgid "+%d more"
 msgstr "+%d ще"
 
-#: calendar/widgets/mini_calendar.py:136
+#: calendar/widgets/mini_calendar.py:137
 msgid "Year"
 msgstr "Рік"
 
@@ -678,97 +704,93 @@ msgstr[2] "%d хвилин"
 msgid "Alarm in %s"
 msgstr "Будильник через %s"
 
-#: clocks/clocks_app.py:131
-msgid "Alarms"
-msgstr "Будильники"
-
-#: clocks/clocks_app.py:133
+#: clocks/clocks_app.py:138
 msgid "Add"
 msgstr "Додати"
 
-#: clocks/clocks_app.py:150
+#: clocks/clocks_app.py:155
 msgid "No alarms are set"
 msgstr "Жодних будильників не встановлено"
 
-#: clocks/clocks_app.py:226
+#: clocks/clocks_app.py:231
 msgid "Alarms will not ring."
 msgstr "Будильники не дзвонитимуть."
 
-#: clocks/clocks_app.py:249
+#: clocks/clocks_app.py:254
 #, python-format
 msgid "Could not load alarms: %s"
 msgstr "Не вдалося завантажити будильники: %s"
 
-#: clocks/clocks_app.py:297 agent/agent.py:98 agent/agent.py:192
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
 msgid "Alarm"
 msgstr "Будильник"
 
-#: clocks/clocks_app.py:333
+#: clocks/clocks_app.py:346
 msgid "Could not update alarm"
 msgstr "Не вдалося оновити будильник"
 
-#: clocks/clocks_app.py:358
+#: clocks/clocks_app.py:371
 msgid "New Alarm"
 msgstr "Новий будильник"
 
-#: clocks/clocks_app.py:408
+#: clocks/clocks_app.py:421
 msgid "Time"
 msgstr "Час"
 
-#: clocks/clocks_app.py:448 clocks/clocks_app.py:558
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
 #, python-format
 msgid "Every %s"
 msgstr "Кожних %s"
 
-#: clocks/clocks_app.py:459
+#: clocks/clocks_app.py:472
 msgid "Choose a date"
 msgstr "Оберіть дату"
 
-#: clocks/clocks_app.py:470
+#: clocks/clocks_app.py:483
 msgid "Clear date"
 msgstr "Очистити дату"
 
-#: clocks/clocks_app.py:488
+#: clocks/clocks_app.py:501
 msgid "Audio files"
 msgstr "Звукові файли"
 
-#: clocks/clocks_app.py:496
+#: clocks/clocks_app.py:509
 msgid "Choose a sound"
 msgstr "Обрати звук"
 
-#: clocks/clocks_app.py:500
+#: clocks/clocks_app.py:513
 msgid "Select"
 msgstr "Обрати"
 
-#: clocks/clocks_app.py:512
+#: clocks/clocks_app.py:525
 msgid "Play selected sound"
 msgstr "Відтворити вибраний звук"
 
-#: clocks/clocks_app.py:518
+#: clocks/clocks_app.py:531
 msgid "Seconds between sounds"
 msgstr "Секунди між звуками"
 
-#: clocks/clocks_app.py:519
+#: clocks/clocks_app.py:532
 msgid "seconds"
 msgstr "секунд"
 
-#: clocks/clocks_app.py:537
+#: clocks/clocks_app.py:550
 msgid "Sound"
 msgstr "Звук"
 
-#: clocks/clocks_app.py:556 clocks/clocks_app.py:660
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
 msgid "Every day"
 msgstr "Щодня"
 
-#: clocks/clocks_app.py:639
+#: clocks/clocks_app.py:652
 msgid "Could not delete alarm"
 msgstr "Не вдалося видалити будильник"
 
-#: clocks/clocks_app.py:640
+#: clocks/clocks_app.py:653
 msgid "Could not save alarm"
 msgstr "Не вдалося зберегти будильник"
 
-#: clocks/clocks_app.py:707
+#: clocks/clocks_app.py:720
 msgid "Could not open alarm database"
 msgstr "Не вдалося відкрити базу даних будильників"
 
@@ -785,8 +807,8 @@ msgid "Snooze"
 msgstr "Нагадати пізніше"
 
 #: agent/agent.py:212
-msgid "Open Clocks"
-msgstr "Відкрити Годинники"
+msgid "Open Alarms"
+msgstr "Відкрити будильники"
 
 #: agent/agent.py:215 agent/agent.py:285
 msgid "Dismiss"
@@ -816,30 +838,30 @@ msgstr[0] "Ця подія почалась %d хвилину тому"
 msgstr[1] "Ця подія почалась %d хвилин тому"
 msgstr[2] "Ця подія почалась %d хвилин тому"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "MON"
 msgstr "ПН"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "TUE"
 msgstr "ВТ"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "WED"
 msgstr "СР"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "THU"
 msgstr "ЧТ"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "FRI"
 msgstr "ПТ"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SAT"
 msgstr "СБ"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SUN"
 msgstr "НД"

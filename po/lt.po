@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-09-23 13:47+0100\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
 "PO-Revision-Date: 2026-11-05 12:28+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
@@ -16,18 +16,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.clockenstein.Calendar.desktop.in:2 calendar/calendar_app.py:74
-#: calendar/event_dialog.py:178 calendar/event_dialog.py:185
-#: calendar/main_window.py:35 calendar/main_window.py:193 calendar/store.py:60
-#: calendar/store.py:72 calendar/backends/caldav.py:296
-#: calendar/backends/caldav.py:298
+#: data/org.x.clockenstein.Calendar.desktop.in:2
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
+#: calendar/calendar_app.py:74 calendar/event_dialog.py:183
+#: calendar/event_dialog.py:190 calendar/main_window.py:36
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
 msgid "Calendar"
 msgstr "Kalendorius"
 
 #: data/org.x.clockenstein.Calendar.desktop.in:3
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:10
 msgid "Manage your events and appointments"
 msgstr "Tvarkyti įvykius ir darbinius susitikimus"
 
@@ -38,11 +40,12 @@ msgstr ""
 "susitikimas;susitikimai;Google;CalDAV;Nextcloud;"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
-#: clocks/clocks_app.py:720
-msgid "Clocks"
-msgstr "Laikrodžiai"
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
+msgstr ""
 
 #: data/org.x.clockenstein.Clocks.desktop.in:3
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:10
 msgid "Set alarms"
 msgstr ""
 
@@ -50,476 +53,493 @@ msgstr ""
 msgid "clock;alarm;wake;"
 msgstr ""
 
-#: calendar/event_dialog.py:79 clocks/clocks_app.py:418
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:12
+msgid ""
+"Clockenstein Calendar lets you manage multiple calendars. It supports local "
+"calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
+msgstr ""
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr "Laikrodžiai"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
+msgid ""
+"Clockenstein Clocks lets you create one-off and repeating alarms, each with "
+"its own label and sound. Alarms ring even when the application is closed, "
+"since they are handled by the Clockenstein background service."
+msgstr ""
+
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
 msgid "AM"
 msgstr "AM"
 
-#: calendar/event_dialog.py:80 clocks/clocks_app.py:419
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
 msgid "PM"
 msgstr "PM"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "New Event"
 msgstr "Naujas įvykis"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "Event Details"
 msgstr "Išsamiau apie įvykį"
 
-#: calendar/event_dialog.py:116 calendar/main_window.py:813
-#: calendar/main_window.py:951 calendar/main_window.py:987
-#: calendar/main_window.py:1069 clocks/clocks_app.py:361
-#: clocks/clocks_app.py:499
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
 msgid "Cancel"
 msgstr "Atsisakyti"
 
-#: calendar/event_dialog.py:116 calendar/preferences.py:16
+#: calendar/event_dialog.py:121 calendar/preferences.py:16
 msgid "Close"
 msgstr "Užverti"
 
-#: calendar/event_dialog.py:118 clocks/clocks_app.py:363
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
 msgid "Delete"
 msgstr "Ištrinti"
 
-#: calendar/event_dialog.py:123 calendar/main_window.py:813
-#: clocks/clocks_app.py:365
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
 msgid "Save"
 msgstr "Įrašyti"
 
-#: calendar/event_dialog.py:139
+#: calendar/event_dialog.py:144
 msgid "Birthday"
 msgstr "Gimtadienis"
 
-#: calendar/event_dialog.py:140
+#: calendar/event_dialog.py:145
 msgid "Focus time"
 msgstr ""
 
-#: calendar/event_dialog.py:141
+#: calendar/event_dialog.py:146
 msgid "From Gmail"
 msgstr ""
 
-#: calendar/event_dialog.py:142
+#: calendar/event_dialog.py:147
 msgid "Out of office"
 msgstr ""
 
-#: calendar/event_dialog.py:143
+#: calendar/event_dialog.py:148
 msgid "Working location"
 msgstr ""
 
-#: calendar/event_dialog.py:148
+#: calendar/event_dialog.py:153
 #, python-format
 msgid "This type of event (%s) cannot be edited."
 msgstr "Šis įvykių tipas (%s) negali būti taisomas."
 
-#: calendar/event_dialog.py:172
+#: calendar/event_dialog.py:177
 msgid "Title"
 msgstr "Pavadinimas"
 
-#: calendar/event_dialog.py:182 calendar/main_window.py:507
-#: calendar/main_window.py:793
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
 msgid "Local"
 msgstr "Vietinis"
 
-#: calendar/event_dialog.py:206 calendar/views/day_view.py:53
-#: calendar/views/day_view.py:329 calendar/views/week_view.py:61
-#: calendar/views/week_view.py:72
+#: calendar/event_dialog.py:214 calendar/views/day_view.py:53
+#: calendar/views/day_view.py:329 calendar/views/week_view.py:62
+#: calendar/views/week_view.py:73
 msgid "All day"
 msgstr "Visą dieną"
 
-#: calendar/event_dialog.py:212
+#: calendar/event_dialog.py:220
 msgid "Start"
 msgstr "Pradžia"
 
-#: calendar/event_dialog.py:222
+#: calendar/event_dialog.py:230
 msgid "End"
 msgstr "Pabaiga"
 
-#: calendar/event_dialog.py:243
+#: calendar/event_dialog.py:251
 msgid "Location"
 msgstr "Vieta"
 
-#: calendar/event_dialog.py:246
+#: calendar/event_dialog.py:254
 msgid "Optional"
 msgstr "Nebūtina"
 
-#: calendar/event_dialog.py:249
+#: calendar/event_dialog.py:257
 msgid "Notes"
 msgstr "Pastabos"
 
-#: calendar/event_dialog.py:368 calendar/event_dialog.py:465
-#: calendar/main_window.py:482 calendar/backends/google.py:480
-#: calendar/views/day_view.py:328 calendar/views/month_view.py:183
-#: calendar/views/month_view.py:329 calendar/views/month_view.py:344
-#: calendar/views/week_view.py:337
+#: calendar/event_dialog.py:383 calendar/event_dialog.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
+#: calendar/views/day_view.py:328 calendar/views/month_view.py:184
+#: calendar/views/month_view.py:330 calendar/views/month_view.py:345
+#: calendar/views/week_view.py:336
 msgid "Untitled"
 msgstr "Be pavadinimo"
 
-#: calendar/event_dialog.py:399 calendar/backends/google.py:291
+#: calendar/event_dialog.py:414 calendar/backends/google.py:291
 #, python-format
 msgid "The event dates are outside the sync range for %s."
 msgstr ""
 
-#: calendar/event_dialog.py:400
+#: calendar/event_dialog.py:415
 msgid "this calendar"
 msgstr ""
 
-#: calendar/event_dialog.py:409
+#: calendar/event_dialog.py:424
 msgid "Saving…"
 msgstr "Įrašoma…"
 
-#: calendar/event_dialog.py:416 calendar/event_dialog.py:453
-#: calendar/event_dialog.py:476 calendar/main_window.py:715
+#: calendar/event_dialog.py:431 calendar/event_dialog.py:468
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
 #, python-format
 msgid "Error: %s"
 msgstr "Klaida: %s"
 
-#: calendar/event_dialog.py:465
+#: calendar/event_dialog.py:481
 #, python-format
 msgid "Delete '%s'?"
 msgstr "Ištrinti „%s“?"
 
-#: calendar/event_dialog.py:467
+#: calendar/event_dialog.py:483
 msgid "This event will be permanently deleted."
 msgstr "Šis įvykis bus visam laikui ištrintas."
 
-#: calendar/main_window.py:146 calendar/main_window.py:1351
+#: calendar/main_window.py:152 calendar/main_window.py:1364
 msgid "Synchronizing online calendars…"
 msgstr "Sinchronizuojami internetiniai kalendoriai…"
 
-#: calendar/main_window.py:148 calendar/main_window.py:1353
+#: calendar/main_window.py:154 calendar/main_window.py:1366
 msgid "Synchronization finished"
 msgstr "Sinchronizavimas užbaigtas"
 
-#: calendar/main_window.py:154 clocks/clocks_app.py:220
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
 msgid "The daemon is not running."
 msgstr "Tarnyba neveikia"
 
-#: calendar/main_window.py:155
+#: calendar/main_window.py:161
 msgid "Synchronization and reminders may be unavailable."
 msgstr "Sinchronizavimas ir priminimai gali būti neprieinami."
 
-#: calendar/main_window.py:158 clocks/clocks_app.py:222
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
 msgid "The notification agent is not running."
 msgstr "Pranešimų agentas neveikia."
 
-#: calendar/main_window.py:159
+#: calendar/main_window.py:165
 msgid "Reminders may be unavailable."
 msgstr "Priminimai gali būti neprieinami"
 
-#: calendar/main_window.py:197 calendar/main_window.py:302
-#: calendar/main_window.py:754
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
 msgid "Calendars"
 msgstr "Kalendoriai"
 
-#: calendar/main_window.py:200 calendar/preferences.py:15
+#: calendar/main_window.py:206 calendar/preferences.py:15
 msgid "Preferences"
 msgstr "Nuostatos"
 
-#: calendar/main_window.py:204
+#: calendar/main_window.py:210
 msgid "About"
 msgstr "Apie"
 
-#: calendar/main_window.py:210
+#: calendar/main_window.py:216
 msgid "Main menu"
 msgstr "Pagrindinis meniu"
 
-#: calendar/main_window.py:220 calendar/main_window.py:447
-#: clocks/clocks_app.py:687
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
 msgid "Today"
 msgstr "Šiandien"
 
-#: calendar/main_window.py:230 calendar/widgets/mini_calendar.py:130
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
 msgid "Month"
 msgstr "Mėnesis"
 
-#: calendar/main_window.py:230
+#: calendar/main_window.py:236
 msgid "Week"
 msgstr "Savaitė"
 
-#: calendar/main_window.py:231
+#: calendar/main_window.py:237
 msgid "Day"
 msgstr "Diena"
 
-#: calendar/main_window.py:239
+#: calendar/main_window.py:245
 msgid "New event (Ctrl+N)"
 msgstr "Naujas įvykis (Vald+N)"
 
-#: calendar/main_window.py:358
+#: calendar/main_window.py:364
 msgid "A calendar application for Linux desktops"
 msgstr "Kalendoriaus programa skirta Linux darbalaukiams"
 
-#: calendar/main_window.py:382 calendar/main_window.py:1366
+#: calendar/main_window.py:388 calendar/main_window.py:1379
 msgid "Some online calendars are disconnected (read-only)."
 msgstr ""
 
-#: calendar/main_window.py:418
+#: calendar/main_window.py:424
 #, python-format
 msgid "This date is outside the sync range for: %s. Events may be missing."
 msgstr ""
 
-#: calendar/main_window.py:448 clocks/clocks_app.py:689
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
 msgid "Tomorrow"
 msgstr "Rytoj"
 
-#: calendar/main_window.py:449
+#: calendar/main_window.py:455
 msgid "Coming Up"
 msgstr "Artėja"
 
-#: calendar/main_window.py:459
+#: calendar/main_window.py:465
 msgid "No upcoming events"
 msgstr "Nėra artėjančių įvykių"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Online"
 msgstr ""
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Offline, read only"
 msgstr ""
 
-#: calendar/main_window.py:521
+#: calendar/main_window.py:528
 msgid "Sync every 2 hours"
 msgstr "Sinchronizuoti kas 2 valandas"
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:529
 msgid "Sync every 15 minutes"
 msgstr "Sinchronizuoti kas 15 minučių"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Sync range"
 msgstr ""
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Status"
 msgstr "Būsena"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Reminders"
 msgstr "Priminimai"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Visible"
 msgstr ""
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Actions"
 msgstr "Veiksmai"
 
-#: calendar/main_window.py:564
+#: calendar/main_window.py:571
 #, python-format
 msgid "Disconnect %s"
 msgstr ""
 
-#: calendar/main_window.py:572
+#: calendar/main_window.py:579
 msgid "Local calendars"
 msgstr "Vietiniai kalendoriai"
 
-#: calendar/main_window.py:582
+#: calendar/main_window.py:589
 msgid "My Calendars"
 msgstr "Mano kalendoriai"
 
-#: calendar/main_window.py:583
+#: calendar/main_window.py:590
 msgid "Other Calendars"
 msgstr "Kiti kalendoriai"
 
-#: calendar/main_window.py:608
+#: calendar/main_window.py:615
 msgid "Show this calendar"
 msgstr "Rodyti šį kalendorių"
 
-#: calendar/main_window.py:622
+#: calendar/main_window.py:629
 msgid "Already synchronized less than 5 minutes ago"
 msgstr "Jau sinchronizuota prieš mažiau nei 5 minutes"
 
-#: calendar/main_window.py:630 calendar/main_window.py:680
-#: calendar/main_window.py:946
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
 msgid "Refresh this calendar"
 msgstr "Atnaujinti šį kalendorių"
 
-#: calendar/main_window.py:651 clocks/clocks_app.py:317
-#: clocks/clocks_app.py:358
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
 msgid "Edit"
 msgstr "Taisyti"
 
-#: calendar/main_window.py:660 calendar/main_window.py:870
+#: calendar/main_window.py:667 calendar/main_window.py:877
 msgid "Remove"
 msgstr "Šalinti"
 
-#: calendar/main_window.py:705 calendar/main_window.py:709
+#: calendar/main_window.py:712 calendar/main_window.py:716
 msgid "2 years ahead"
 msgstr ""
 
-#: calendar/main_window.py:706
+#: calendar/main_window.py:713
 msgid "1 year ahead"
 msgstr ""
 
-#: calendar/main_window.py:707
+#: calendar/main_window.py:714
 msgid "3 months ahead"
 msgstr ""
 
-#: calendar/main_window.py:708
+#: calendar/main_window.py:715
 msgid "Too many events"
 msgstr "Per daug įvykių"
 
-#: calendar/main_window.py:717
+#: calendar/main_window.py:724
 msgid "Not synchronized"
 msgstr ""
 
-#: calendar/main_window.py:722
+#: calendar/main_window.py:729
 msgid "just now"
 msgstr "ką tik"
 
-#: calendar/main_window.py:725
+#: calendar/main_window.py:732
 msgid "1 minute ago"
 msgstr "prieš 1 min."
 
-#: calendar/main_window.py:726
+#: calendar/main_window.py:733
 #, python-format
 msgid "%d minutes ago"
 msgstr "prieš %d min."
 
-#: calendar/main_window.py:729
+#: calendar/main_window.py:736
 msgid "1 hour ago"
 msgstr "prieš 1 val."
 
-#: calendar/main_window.py:730
+#: calendar/main_window.py:737
 #, python-format
 msgid "%d hours ago"
 msgstr "prieš %d val."
 
-#: calendar/main_window.py:733
+#: calendar/main_window.py:740
 msgid "1 day ago"
 msgstr "prieš 1 d."
 
-#: calendar/main_window.py:734
+#: calendar/main_window.py:741
 #, python-format
 msgid "%d days ago"
 msgstr "prieš %d d."
 
-#: calendar/main_window.py:735
+#: calendar/main_window.py:742
 #, python-format
 msgid "Last sync: %s"
 msgstr "Paskutinis sinchronizavimas: %s"
 
-#: calendar/main_window.py:736
+#: calendar/main_window.py:743
 msgid "Not synced yet"
 msgstr "Kol kas nesinchronizuota"
 
-#: calendar/main_window.py:755
+#: calendar/main_window.py:762
 msgid "Add a New Calendar…"
 msgstr "Pridėti naują kalendorių…"
 
-#: calendar/main_window.py:795
+#: calendar/main_window.py:802
 msgid "CalDAV (Nextcloud, Memotoo, etc.)"
 msgstr "CalDAV (Nextcloud, Memotoo ir t.t.)"
 
-#: calendar/main_window.py:812
+#: calendar/main_window.py:819
 msgid "Edit Calendar"
 msgstr "Taisyti kalendorių"
 
-#: calendar/main_window.py:821 calendar/main_window.py:960
-#: clocks/clocks_app.py:382
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
 msgid "Name"
 msgstr "Pavadinimas"
 
-#: calendar/main_window.py:827 calendar/main_window.py:962
+#: calendar/main_window.py:834 calendar/main_window.py:969
 msgid "Color"
 msgstr "Spalva"
 
-#: calendar/main_window.py:861 calendar/store.py:77
+#: calendar/main_window.py:868 calendar/store.py:77
 msgid "At least one local calendar is required"
 msgstr "Reikalingas bent vienas vietinis kalendorius"
 
-#: calendar/main_window.py:868
+#: calendar/main_window.py:875
 #, python-format
 msgid "Remove %s?"
 msgstr "Šalinti %s?"
 
-#: calendar/main_window.py:871
+#: calendar/main_window.py:878
 msgid "All the events from this calendar will be permanently removed."
 msgstr "Visi įvykiai iš šio kalendoriaus bus visam laikui pašalinti."
 
-#: calendar/main_window.py:890 calendar/main_window.py:925
+#: calendar/main_window.py:897 calendar/main_window.py:932
 #, python-format
 msgid "Refresh requested for %s…"
 msgstr ""
 
-#: calendar/main_window.py:907
+#: calendar/main_window.py:914
 msgid "Remind me about events in this calendar"
 msgstr ""
 
-#: calendar/main_window.py:924
+#: calendar/main_window.py:931
 msgid "Refresh requested"
 msgstr ""
 
-#: calendar/main_window.py:947
+#: calendar/main_window.py:954
 #, python-format
 msgid "Could not request refresh: %s"
 msgstr ""
 
-#: calendar/main_window.py:950
+#: calendar/main_window.py:957
 msgid "New Calendar"
 msgstr "Naujas kalendorius"
 
-#: calendar/main_window.py:951
+#: calendar/main_window.py:958
 msgid "Create"
 msgstr "Sukurti"
 
-#: calendar/main_window.py:981
+#: calendar/main_window.py:988
 msgid "No Google accounts were found in Online Accounts."
 msgstr ""
 
-#: calendar/main_window.py:986
+#: calendar/main_window.py:993
 msgid "Google Account"
 msgstr ""
 
-#: calendar/main_window.py:988 calendar/main_window.py:1069
+#: calendar/main_window.py:995 calendar/main_window.py:1076
 msgid "Connect"
 msgstr ""
 
-#: calendar/main_window.py:993
+#: calendar/main_window.py:1000
 msgid "Choose an account"
 msgstr "Pasirinkti paskyrą"
 
-#: calendar/main_window.py:1007 calendar/main_window.py:1011
-#: calendar/main_window.py:1088
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
 msgid "Connecting…"
 msgstr ""
 
-#: calendar/main_window.py:1023 calendar/main_window.py:1101
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
 msgid "Requesting initial synchronization…"
 msgstr ""
 
-#: calendar/main_window.py:1040
+#: calendar/main_window.py:1047
 msgid "Could not connect the Google account"
 msgstr ""
 
-#: calendar/main_window.py:1056
+#: calendar/main_window.py:1063
 msgid "Could not connect to the CalDAV server"
 msgstr "Nepavyko prisijungti prie CalDAV serverio"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Server URL"
 msgstr "Serverio URL"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Username"
 msgstr "Naudotojo vardas"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Password"
 msgstr "Slaptažodis"
 
-#: calendar/main_window.py:1112
+#: calendar/main_window.py:1119
 #, python-format
 msgid "Disconnect %s?"
 msgstr ""
 
-#: calendar/main_window.py:1115
+#: calendar/main_window.py:1122
 msgid ""
 "This online calendar will be disconnected and removed from the application."
 msgstr ""
 
-#: calendar/main_window.py:1313
+#: calendar/main_window.py:1326
 msgid "Connecting to online calendars…"
 msgstr ""
 
@@ -556,40 +576,40 @@ msgstr ""
 msgid "Unknown event %s"
 msgstr "Nežinomas įvykis %s"
 
-#: calendar/backends/caldav.py:58
+#: calendar/backends/caldav.py:61
 msgid "A username and password are required"
 msgstr "Reikalingas naudotojo vardas ir slaptažodis"
 
-#: calendar/backends/caldav.py:60
+#: calendar/backends/caldav.py:63
 msgid "Contacting CalDAV server…"
 msgstr "Susisiekiama su CalDAV serveriu…"
 
-#: calendar/backends/caldav.py:96 calendar/backends/caldav.py:204
+#: calendar/backends/caldav.py:99 calendar/backends/caldav.py:207
 msgid "Password not found in the keyring"
 msgstr "Slaptažodis raktinėje nerastas"
 
-#: calendar/backends/caldav.py:166
+#: calendar/backends/caldav.py:169
 msgid "The event has no CalDAV resource URL"
 msgstr "Įvykis neturi jokio CalDAV ištekliaus URL adreso"
 
-#: calendar/backends/caldav.py:215
+#: calendar/backends/caldav.py:218
 msgid "This CalDAV account is offline. It is now read-only."
 msgstr ""
 
-#: calendar/backends/caldav.py:274
+#: calendar/backends/caldav.py:283
 #, python-format
 msgid "Calendar CalDAV password for %s"
 msgstr ""
 
-#: calendar/backends/caldav.py:276
+#: calendar/backends/caldav.py:285
 msgid "Could not save the password in the keyring"
 msgstr "Nepavyko įrašyti slaptažodžio į raktinę"
 
-#: calendar/backends/caldav.py:320
+#: calendar/backends/caldav.py:327
 msgid "A server URL is required"
 msgstr "Reikalingas serverio URL"
 
-#: calendar/backends/caldav.py:324
+#: calendar/backends/caldav.py:331
 msgid "CalDAV server URLs must use HTTP or HTTPS"
 msgstr "CalDAV serverio URL adresai privalo naudoti HTTP arba HTTPS"
 
@@ -647,12 +667,12 @@ msgstr ""
 msgid "Could not obtain Google authorization: %s"
 msgstr ""
 
-#: calendar/views/month_view.py:263
+#: calendar/views/month_view.py:264
 #, python-format
 msgid "+%d more"
 msgstr ""
 
-#: calendar/widgets/mini_calendar.py:136
+#: calendar/widgets/mini_calendar.py:137
 msgid "Year"
 msgstr ""
 
@@ -675,97 +695,93 @@ msgstr[1] ""
 msgid "Alarm in %s"
 msgstr ""
 
-#: clocks/clocks_app.py:131
-msgid "Alarms"
-msgstr ""
-
-#: clocks/clocks_app.py:133
+#: clocks/clocks_app.py:138
 msgid "Add"
 msgstr "Pridėti"
 
-#: clocks/clocks_app.py:150
+#: clocks/clocks_app.py:155
 msgid "No alarms are set"
 msgstr ""
 
-#: clocks/clocks_app.py:226
+#: clocks/clocks_app.py:231
 msgid "Alarms will not ring."
 msgstr ""
 
-#: clocks/clocks_app.py:249
+#: clocks/clocks_app.py:254
 #, python-format
 msgid "Could not load alarms: %s"
 msgstr ""
 
-#: clocks/clocks_app.py:297 agent/agent.py:98 agent/agent.py:192
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
 msgid "Alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:333
+#: clocks/clocks_app.py:346
 msgid "Could not update alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:358
+#: clocks/clocks_app.py:371
 msgid "New Alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:408
+#: clocks/clocks_app.py:421
 msgid "Time"
 msgstr "Laikas"
 
-#: clocks/clocks_app.py:448 clocks/clocks_app.py:558
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
 #, python-format
 msgid "Every %s"
 msgstr ""
 
-#: clocks/clocks_app.py:459
+#: clocks/clocks_app.py:472
 msgid "Choose a date"
 msgstr "Pasirinkti datą"
 
-#: clocks/clocks_app.py:470
+#: clocks/clocks_app.py:483
 msgid "Clear date"
 msgstr "Išvalyti datą"
 
-#: clocks/clocks_app.py:488
+#: clocks/clocks_app.py:501
 msgid "Audio files"
 msgstr "Garso failai"
 
-#: clocks/clocks_app.py:496
+#: clocks/clocks_app.py:509
 msgid "Choose a sound"
 msgstr "Pasirinkti garsą"
 
-#: clocks/clocks_app.py:500
+#: clocks/clocks_app.py:513
 msgid "Select"
 msgstr "Pasirinkti"
 
-#: clocks/clocks_app.py:512
+#: clocks/clocks_app.py:525
 msgid "Play selected sound"
 msgstr "Atkurti pasirinktą garsą"
 
-#: clocks/clocks_app.py:518
+#: clocks/clocks_app.py:531
 msgid "Seconds between sounds"
 msgstr ""
 
-#: clocks/clocks_app.py:519
+#: clocks/clocks_app.py:532
 msgid "seconds"
 msgstr ""
 
-#: clocks/clocks_app.py:537
+#: clocks/clocks_app.py:550
 msgid "Sound"
 msgstr "Garsas"
 
-#: clocks/clocks_app.py:556 clocks/clocks_app.py:660
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
 msgid "Every day"
 msgstr ""
 
-#: clocks/clocks_app.py:639
+#: clocks/clocks_app.py:652
 msgid "Could not delete alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:640
+#: clocks/clocks_app.py:653
 msgid "Could not save alarm"
 msgstr ""
 
-#: clocks/clocks_app.py:707
+#: clocks/clocks_app.py:720
 msgid "Could not open alarm database"
 msgstr ""
 
@@ -782,7 +798,7 @@ msgid "Snooze"
 msgstr ""
 
 #: agent/agent.py:212
-msgid "Open Clocks"
+msgid "Open Alarms"
 msgstr ""
 
 #: agent/agent.py:215 agent/agent.py:285
@@ -813,30 +829,30 @@ msgstr[0] "Šis įvykis prasidėjo prieš %d minutę"
 msgstr[1] "Šis įvykis prasidėjo prieš %d minutes"
 msgstr[2] "Šis įvykis prasidėjo prieš %d minučių"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "MON"
 msgstr "PIR"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "TUE"
 msgstr "ANT"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "WED"
 msgstr "TRE"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "THU"
 msgstr "KET"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "FRI"
 msgstr "PEN"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SAT"
 msgstr "ŠEŠ"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SUN"
 msgstr "SEK"

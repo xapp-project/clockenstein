@@ -7,26 +7,28 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-09-23 13:47+0100\n"
-"PO-Revision-Date: 2026-10-15 17:50+0000\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
+"PO-Revision-Date: 2026-12-12 18:35+0000\n"
 "Last-Translator: Asier Iturralde Sarasola <Unknown>\n"
 "Language-Team: Basque <eu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.clockenstein.Calendar.desktop.in:2 calendar/calendar_app.py:74
-#: calendar/event_dialog.py:178 calendar/event_dialog.py:185
-#: calendar/main_window.py:35 calendar/main_window.py:193 calendar/store.py:60
-#: calendar/store.py:72 calendar/backends/caldav.py:296
-#: calendar/backends/caldav.py:298
+#: data/org.x.clockenstein.Calendar.desktop.in:2
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
+#: calendar/calendar_app.py:74 calendar/event_dialog.py:183
+#: calendar/event_dialog.py:190 calendar/main_window.py:36
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
 msgid "Calendar"
 msgstr "Egutegia"
 
 #: data/org.x.clockenstein.Calendar.desktop.in:3
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:10
 msgid "Manage your events and appointments"
 msgstr "Kudeatu zure gertaera eta hitzorduak"
 
@@ -35,11 +37,12 @@ msgid "calendar;event;appointment;Google;CalDAV;Nextcloud;"
 msgstr "egutegia;ekitaldia;hitzordua;Google;CalDAV;Nextcloud;"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
-#: clocks/clocks_app.py:720
-msgid "Clocks"
-msgstr "Ordulariak"
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
+msgstr "Alarmak"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:3
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:10
 msgid "Set alarms"
 msgstr "Ezarri alarmak"
 
@@ -47,477 +50,501 @@ msgstr "Ezarri alarmak"
 msgid "clock;alarm;wake;"
 msgstr "erlojua;alarma;iratzarri;"
 
-#: calendar/event_dialog.py:79 clocks/clocks_app.py:418
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:12
+msgid ""
+"Clockenstein Calendar lets you manage multiple calendars. It supports local "
+"calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
+msgstr ""
+"Clockenstein Egutegiak aukera ematen dizu hainbat egutegi kudeatzeko. "
+"Egutegi lokalak, Google Calendar eta CalDAV (Nextcloud, Memotoo...) onartzen "
+"ditu."
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr "Ordulariak"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
+msgid ""
+"Clockenstein Clocks lets you create one-off and repeating alarms, each with "
+"its own label and sound. Alarms ring even when the application is closed, "
+"since they are handled by the Clockenstein background service."
+msgstr ""
+"Clockenstein Erlojuak aukera ematen dizu aldi bakarrerako alarmak eta "
+"errepikatzen direnak sortzeko, bakoitza bere etiketa eta soinuarekin. "
+"Alarmek aplikazioa itxita dagoela ere jotzen dute, Clockenstein atzeko "
+"planoko zerbitzuak maneiatzen baititu."
+
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
 msgid "AM"
 msgstr "AM"
 
-#: calendar/event_dialog.py:80 clocks/clocks_app.py:419
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
 msgid "PM"
 msgstr "PM"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "New Event"
 msgstr "Gertaera berria"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "Event Details"
 msgstr "Gertaeraren xehetasunak"
 
-#: calendar/event_dialog.py:116 calendar/main_window.py:813
-#: calendar/main_window.py:951 calendar/main_window.py:987
-#: calendar/main_window.py:1069 clocks/clocks_app.py:361
-#: clocks/clocks_app.py:499
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
 msgid "Cancel"
 msgstr "Utzi"
 
-#: calendar/event_dialog.py:116 calendar/preferences.py:16
+#: calendar/event_dialog.py:121 calendar/preferences.py:16
 msgid "Close"
 msgstr "Itxi"
 
-#: calendar/event_dialog.py:118 clocks/clocks_app.py:363
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
 msgid "Delete"
 msgstr "Ezabatu"
 
-#: calendar/event_dialog.py:123 calendar/main_window.py:813
-#: clocks/clocks_app.py:365
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
 msgid "Save"
 msgstr "Gorde"
 
-#: calendar/event_dialog.py:139
+#: calendar/event_dialog.py:144
 msgid "Birthday"
 msgstr "Urtebetetzea"
 
-#: calendar/event_dialog.py:140
+#: calendar/event_dialog.py:145
 msgid "Focus time"
 msgstr "Kontzentratzeko denbora"
 
-#: calendar/event_dialog.py:141
+#: calendar/event_dialog.py:146
 msgid "From Gmail"
 msgstr "Gmail-etik"
 
-#: calendar/event_dialog.py:142
+#: calendar/event_dialog.py:147
 msgid "Out of office"
 msgstr "Bulegotik kanpo"
 
-#: calendar/event_dialog.py:143
+#: calendar/event_dialog.py:148
 msgid "Working location"
 msgstr "Lantokia"
 
-#: calendar/event_dialog.py:148
+#: calendar/event_dialog.py:153
 #, python-format
 msgid "This type of event (%s) cannot be edited."
 msgstr "Gertaera mota hau (%s) ezin da editatu."
 
-#: calendar/event_dialog.py:172
+#: calendar/event_dialog.py:177
 msgid "Title"
 msgstr "Izenburua"
 
-#: calendar/event_dialog.py:182 calendar/main_window.py:507
-#: calendar/main_window.py:793
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
 msgid "Local"
 msgstr "Lokala"
 
-#: calendar/event_dialog.py:206 calendar/views/day_view.py:53
-#: calendar/views/day_view.py:329 calendar/views/week_view.py:61
-#: calendar/views/week_view.py:72
+#: calendar/event_dialog.py:214 calendar/views/day_view.py:53
+#: calendar/views/day_view.py:329 calendar/views/week_view.py:62
+#: calendar/views/week_view.py:73
 msgid "All day"
 msgstr "Egun osoa"
 
-#: calendar/event_dialog.py:212
+#: calendar/event_dialog.py:220
 msgid "Start"
 msgstr "Hasiera"
 
-#: calendar/event_dialog.py:222
+#: calendar/event_dialog.py:230
 msgid "End"
 msgstr "Amaiera"
 
-#: calendar/event_dialog.py:243
+#: calendar/event_dialog.py:251
 msgid "Location"
 msgstr "Kokalekua"
 
-#: calendar/event_dialog.py:246
+#: calendar/event_dialog.py:254
 msgid "Optional"
 msgstr "Hautazkoa"
 
-#: calendar/event_dialog.py:249
+#: calendar/event_dialog.py:257
 msgid "Notes"
 msgstr "Oharrak"
 
-#: calendar/event_dialog.py:368 calendar/event_dialog.py:465
-#: calendar/main_window.py:482 calendar/backends/google.py:480
-#: calendar/views/day_view.py:328 calendar/views/month_view.py:183
-#: calendar/views/month_view.py:329 calendar/views/month_view.py:344
-#: calendar/views/week_view.py:337
+#: calendar/event_dialog.py:383 calendar/event_dialog.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
+#: calendar/views/day_view.py:328 calendar/views/month_view.py:184
+#: calendar/views/month_view.py:330 calendar/views/month_view.py:345
+#: calendar/views/week_view.py:336
 msgid "Untitled"
 msgstr "Izengabea"
 
-#: calendar/event_dialog.py:399 calendar/backends/google.py:291
+#: calendar/event_dialog.py:414 calendar/backends/google.py:291
 #, python-format
 msgid "The event dates are outside the sync range for %s."
 msgstr "Gertaeraren datak %s(r)en sinkronizazio tartetik kanpo daude."
 
-#: calendar/event_dialog.py:400
+#: calendar/event_dialog.py:415
 msgid "this calendar"
 msgstr "egutegi hau"
 
-#: calendar/event_dialog.py:409
+#: calendar/event_dialog.py:424
 msgid "Saving…"
 msgstr "Gordetzen…"
 
-#: calendar/event_dialog.py:416 calendar/event_dialog.py:453
-#: calendar/event_dialog.py:476 calendar/main_window.py:715
+#: calendar/event_dialog.py:431 calendar/event_dialog.py:468
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
 #, python-format
 msgid "Error: %s"
 msgstr "Errorea: %s"
 
-#: calendar/event_dialog.py:465
+#: calendar/event_dialog.py:481
 #, python-format
 msgid "Delete '%s'?"
 msgstr "Ezabatu '%s'?"
 
-#: calendar/event_dialog.py:467
+#: calendar/event_dialog.py:483
 msgid "This event will be permanently deleted."
 msgstr "Gertaera behin betiko ezabatuko da."
 
-#: calendar/main_window.py:146 calendar/main_window.py:1351
+#: calendar/main_window.py:152 calendar/main_window.py:1364
 msgid "Synchronizing online calendars…"
 msgstr "Online egutegiak sinkronizatzen..."
 
-#: calendar/main_window.py:148 calendar/main_window.py:1353
+#: calendar/main_window.py:154 calendar/main_window.py:1366
 msgid "Synchronization finished"
 msgstr "Sinkronizazioa amaitu da"
 
-#: calendar/main_window.py:154 clocks/clocks_app.py:220
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
 msgid "The daemon is not running."
 msgstr "Daemona ez dago martxan."
 
-#: calendar/main_window.py:155
+#: calendar/main_window.py:161
 msgid "Synchronization and reminders may be unavailable."
 msgstr "Baliteke sinkronizazioa eta abisuak erabilgarri ez egotea."
 
-#: calendar/main_window.py:158 clocks/clocks_app.py:222
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
 msgid "The notification agent is not running."
 msgstr "Jakinarazpen-agentea ez dago martxan."
 
-#: calendar/main_window.py:159
+#: calendar/main_window.py:165
 msgid "Reminders may be unavailable."
 msgstr "Baliteke abisuak erabilgarri ez egotea."
 
-#: calendar/main_window.py:197 calendar/main_window.py:302
-#: calendar/main_window.py:754
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
 msgid "Calendars"
 msgstr "Egutegiak"
 
-#: calendar/main_window.py:200 calendar/preferences.py:15
+#: calendar/main_window.py:206 calendar/preferences.py:15
 msgid "Preferences"
 msgstr "Hobespenak"
 
-#: calendar/main_window.py:204
+#: calendar/main_window.py:210
 msgid "About"
 msgstr "Honi buruz"
 
-#: calendar/main_window.py:210
+#: calendar/main_window.py:216
 msgid "Main menu"
 msgstr "Menu nagusia"
 
-#: calendar/main_window.py:220 calendar/main_window.py:447
-#: clocks/clocks_app.py:687
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
 msgid "Today"
 msgstr "Gaur"
 
-#: calendar/main_window.py:230 calendar/widgets/mini_calendar.py:130
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
 msgid "Month"
 msgstr "Hilabetea"
 
-#: calendar/main_window.py:230
+#: calendar/main_window.py:236
 msgid "Week"
 msgstr "Astea"
 
-#: calendar/main_window.py:231
+#: calendar/main_window.py:237
 msgid "Day"
 msgstr "Eguna"
 
-#: calendar/main_window.py:239
+#: calendar/main_window.py:245
 msgid "New event (Ctrl+N)"
 msgstr "Gertaera berria (Ctrl+N)"
 
-#: calendar/main_window.py:358
+#: calendar/main_window.py:364
 msgid "A calendar application for Linux desktops"
 msgstr "Linux mahaigainetarako egutegi aplikazio bat"
 
-#: calendar/main_window.py:382 calendar/main_window.py:1366
+#: calendar/main_window.py:388 calendar/main_window.py:1379
 msgid "Some online calendars are disconnected (read-only)."
 msgstr "Lineako zenbait egutegi deskonektatuta daude (irakurtzeko bakarrik)"
 
-#: calendar/main_window.py:418
+#: calendar/main_window.py:424
 #, python-format
 msgid "This date is outside the sync range for: %s. Events may be missing."
 msgstr ""
 "Data %s(r)en sinkronizazio tartetik kanpo dago. Gertaerak falta daitezke."
 
-#: calendar/main_window.py:448 clocks/clocks_app.py:689
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
 msgid "Tomorrow"
 msgstr "Bihar"
 
-#: calendar/main_window.py:449
+#: calendar/main_window.py:455
 msgid "Coming Up"
 msgstr "Laster"
 
-#: calendar/main_window.py:459
+#: calendar/main_window.py:465
 msgid "No upcoming events"
 msgstr "Ez dago hurrengo gertaerarik"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Online"
 msgstr "Online"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Offline, read only"
 msgstr "Konexiorik gabe, irakurtzeko bakarrik"
 
-#: calendar/main_window.py:521
+#: calendar/main_window.py:528
 msgid "Sync every 2 hours"
 msgstr "Sinkronizatu bi ordutik behin"
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:529
 msgid "Sync every 15 minutes"
 msgstr "Sinkronizatu 15 minututik behin"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Sync range"
 msgstr "Sinkronizazio tartea"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Status"
 msgstr "Egoera"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Reminders"
 msgstr "Oroigarriak"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Visible"
 msgstr "Ikusgai"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Actions"
 msgstr "Ekintzak"
 
-#: calendar/main_window.py:564
+#: calendar/main_window.py:571
 #, python-format
 msgid "Disconnect %s"
 msgstr "Deskonektatu %s"
 
-#: calendar/main_window.py:572
+#: calendar/main_window.py:579
 msgid "Local calendars"
 msgstr "Egutegi lokalak"
 
-#: calendar/main_window.py:582
+#: calendar/main_window.py:589
 msgid "My Calendars"
 msgstr "Nire egutegiak"
 
-#: calendar/main_window.py:583
+#: calendar/main_window.py:590
 msgid "Other Calendars"
 msgstr "Beste egutegi batzuk"
 
-#: calendar/main_window.py:608
+#: calendar/main_window.py:615
 msgid "Show this calendar"
 msgstr "Erakutsi egutegi hau"
 
-#: calendar/main_window.py:622
+#: calendar/main_window.py:629
 msgid "Already synchronized less than 5 minutes ago"
 msgstr "Dagoeneko sinkronizatu da duela 5 minutu"
 
-#: calendar/main_window.py:630 calendar/main_window.py:680
-#: calendar/main_window.py:946
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
 msgid "Refresh this calendar"
 msgstr "Eguneratu egutegi hau"
 
-#: calendar/main_window.py:651 clocks/clocks_app.py:317
-#: clocks/clocks_app.py:358
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
 msgid "Edit"
 msgstr "Editatu"
 
-#: calendar/main_window.py:660 calendar/main_window.py:870
+#: calendar/main_window.py:667 calendar/main_window.py:877
 msgid "Remove"
 msgstr "Kendu"
 
-#: calendar/main_window.py:705 calendar/main_window.py:709
+#: calendar/main_window.py:712 calendar/main_window.py:716
 msgid "2 years ahead"
 msgstr "2 urte aurretik"
 
-#: calendar/main_window.py:706
+#: calendar/main_window.py:713
 msgid "1 year ahead"
 msgstr "Urte bat aurretik"
 
-#: calendar/main_window.py:707
+#: calendar/main_window.py:714
 msgid "3 months ahead"
 msgstr "3 hilabete aurretik"
 
-#: calendar/main_window.py:708
+#: calendar/main_window.py:715
 msgid "Too many events"
 msgstr "Gertaera gehiegi"
 
-#: calendar/main_window.py:717
+#: calendar/main_window.py:724
 msgid "Not synchronized"
 msgstr "Ez dago sinkronizatuta"
 
-#: calendar/main_window.py:722
+#: calendar/main_window.py:729
 msgid "just now"
 msgstr "oraintxe bertan"
 
-#: calendar/main_window.py:725
+#: calendar/main_window.py:732
 msgid "1 minute ago"
 msgstr "duela minutu bat"
 
-#: calendar/main_window.py:726
+#: calendar/main_window.py:733
 #, python-format
 msgid "%d minutes ago"
 msgstr "duela %d minutu"
 
-#: calendar/main_window.py:729
+#: calendar/main_window.py:736
 msgid "1 hour ago"
 msgstr "duela ordubete"
 
-#: calendar/main_window.py:730
+#: calendar/main_window.py:737
 #, python-format
 msgid "%d hours ago"
 msgstr "duela %d ordu"
 
-#: calendar/main_window.py:733
+#: calendar/main_window.py:740
 msgid "1 day ago"
 msgstr "duela egun bat"
 
-#: calendar/main_window.py:734
+#: calendar/main_window.py:741
 #, python-format
 msgid "%d days ago"
 msgstr "duela %d egun"
 
-#: calendar/main_window.py:735
+#: calendar/main_window.py:742
 #, python-format
 msgid "Last sync: %s"
 msgstr "Azken sinkronizazioa: %s"
 
-#: calendar/main_window.py:736
+#: calendar/main_window.py:743
 msgid "Not synced yet"
 msgstr "Ez da sinkronizatu oraindik"
 
-#: calendar/main_window.py:755
+#: calendar/main_window.py:762
 msgid "Add a New Calendar…"
 msgstr "Gehitu egutegi berria..."
 
-#: calendar/main_window.py:795
+#: calendar/main_window.py:802
 msgid "CalDAV (Nextcloud, Memotoo, etc.)"
 msgstr "CalDAV (Nextcloud, Memotoo...)"
 
-#: calendar/main_window.py:812
+#: calendar/main_window.py:819
 msgid "Edit Calendar"
 msgstr "Editatu egutegia"
 
-#: calendar/main_window.py:821 calendar/main_window.py:960
-#: clocks/clocks_app.py:382
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
 msgid "Name"
 msgstr "Izena"
 
-#: calendar/main_window.py:827 calendar/main_window.py:962
+#: calendar/main_window.py:834 calendar/main_window.py:969
 msgid "Color"
 msgstr "Kolorea"
 
-#: calendar/main_window.py:861 calendar/store.py:77
+#: calendar/main_window.py:868 calendar/store.py:77
 msgid "At least one local calendar is required"
 msgstr "Gutxienez egutegi lokal bat behar da"
 
-#: calendar/main_window.py:868
+#: calendar/main_window.py:875
 #, python-format
 msgid "Remove %s?"
 msgstr "Kendu %s?"
 
-#: calendar/main_window.py:871
+#: calendar/main_window.py:878
 msgid "All the events from this calendar will be permanently removed."
 msgstr "Egutegi honetako gertaera guztiak behin betiko ezabatuko dira."
 
-#: calendar/main_window.py:890 calendar/main_window.py:925
+#: calendar/main_window.py:897 calendar/main_window.py:932
 #, python-format
 msgid "Refresh requested for %s…"
 msgstr "Eguneratzea eskatuta honentzat: %s..."
 
-#: calendar/main_window.py:907
+#: calendar/main_window.py:914
 msgid "Remind me about events in this calendar"
 msgstr "Gogorarazi egutegi honetako gertaerak"
 
-#: calendar/main_window.py:924
+#: calendar/main_window.py:931
 msgid "Refresh requested"
 msgstr "Eguneratzea eskatuta"
 
-#: calendar/main_window.py:947
+#: calendar/main_window.py:954
 #, python-format
 msgid "Could not request refresh: %s"
 msgstr "Ezin izan da eguneratu: %s"
 
-#: calendar/main_window.py:950
+#: calendar/main_window.py:957
 msgid "New Calendar"
 msgstr "Egutegi berria"
 
-#: calendar/main_window.py:951
+#: calendar/main_window.py:958
 msgid "Create"
 msgstr "Sortu"
 
-#: calendar/main_window.py:981
+#: calendar/main_window.py:988
 msgid "No Google accounts were found in Online Accounts."
 msgstr "Ez da Google konturik aurkitu Online kontuetan."
 
-#: calendar/main_window.py:986
+#: calendar/main_window.py:993
 msgid "Google Account"
 msgstr "Google kontua"
 
-#: calendar/main_window.py:988 calendar/main_window.py:1069
+#: calendar/main_window.py:995 calendar/main_window.py:1076
 msgid "Connect"
 msgstr "Konektatu"
 
-#: calendar/main_window.py:993
+#: calendar/main_window.py:1000
 msgid "Choose an account"
 msgstr "Aukeratu kontu bat"
 
-#: calendar/main_window.py:1007 calendar/main_window.py:1011
-#: calendar/main_window.py:1088
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
 msgid "Connecting…"
 msgstr "Konektatzen..."
 
-#: calendar/main_window.py:1023 calendar/main_window.py:1101
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
 msgid "Requesting initial synchronization…"
 msgstr "Hasierako sinkronizazioa eskatzen..."
 
-#: calendar/main_window.py:1040
+#: calendar/main_window.py:1047
 msgid "Could not connect the Google account"
 msgstr "Ezin izan da Google kontura konektatu"
 
-#: calendar/main_window.py:1056
+#: calendar/main_window.py:1063
 msgid "Could not connect to the CalDAV server"
 msgstr "Ezin izan da konektatu CalDAV zerbitzarira"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Server URL"
 msgstr "Zerbitzariaren URL-a"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Username"
 msgstr "Erabiltzaile-izena"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Password"
 msgstr "Pasahitza"
 
-#: calendar/main_window.py:1112
+#: calendar/main_window.py:1119
 #, python-format
 msgid "Disconnect %s?"
 msgstr "Deskonektatu %s?"
 
-#: calendar/main_window.py:1115
+#: calendar/main_window.py:1122
 msgid ""
 "This online calendar will be disconnected and removed from the application."
 msgstr "Online egutegi hau deskonektatu eta aplikaziotik kenduko da."
 
-#: calendar/main_window.py:1313
+#: calendar/main_window.py:1326
 msgid "Connecting to online calendars…"
 msgstr "Online egutegietara konektatzen..."
 
@@ -554,40 +581,40 @@ msgstr "Pertsonala"
 msgid "Unknown event %s"
 msgstr "Gertaera ezezaguna %s"
 
-#: calendar/backends/caldav.py:58
+#: calendar/backends/caldav.py:61
 msgid "A username and password are required"
 msgstr "Erabiltzaile-izena eta pasahitza behar dira"
 
-#: calendar/backends/caldav.py:60
+#: calendar/backends/caldav.py:63
 msgid "Contacting CalDAV server…"
 msgstr "CalDAV zerbitzariarekin kontaktatzen..."
 
-#: calendar/backends/caldav.py:96 calendar/backends/caldav.py:204
+#: calendar/backends/caldav.py:99 calendar/backends/caldav.py:207
 msgid "Password not found in the keyring"
 msgstr "Ez da pasahitza aurkitu gako-sortan"
 
-#: calendar/backends/caldav.py:166
+#: calendar/backends/caldav.py:169
 msgid "The event has no CalDAV resource URL"
 msgstr "Gertaerak ez dauka CalDAV baliabidearen URL-rik"
 
-#: calendar/backends/caldav.py:215
+#: calendar/backends/caldav.py:218
 msgid "This CalDAV account is offline. It is now read-only."
 msgstr "CalDAV kontu hau lineaz kanpo dago. Orain irakurtzeko soilik da."
 
-#: calendar/backends/caldav.py:274
+#: calendar/backends/caldav.py:283
 #, python-format
 msgid "Calendar CalDAV password for %s"
 msgstr "Egutegiaren CalDAV pasahitza honentzat: %s"
 
-#: calendar/backends/caldav.py:276
+#: calendar/backends/caldav.py:285
 msgid "Could not save the password in the keyring"
 msgstr "Ezin izan da pasahitza gorde gako-sortan"
 
-#: calendar/backends/caldav.py:320
+#: calendar/backends/caldav.py:327
 msgid "A server URL is required"
 msgstr "Zerbitzariaren URL-a behar da"
 
-#: calendar/backends/caldav.py:324
+#: calendar/backends/caldav.py:331
 msgid "CalDAV server URLs must use HTTP or HTTPS"
 msgstr "CalDAV zerbitzariaren URLek HTTP edo HTTPS erabili behar dute"
 
@@ -645,12 +672,12 @@ msgstr "Online kontuak ez du sarbide tokenik itzuli"
 msgid "Could not obtain Google authorization: %s"
 msgstr "Ezin izan da Googleren baimenik lortu: %s"
 
-#: calendar/views/month_view.py:263
+#: calendar/views/month_view.py:264
 #, python-format
 msgid "+%d more"
 msgstr "+%d gehiago"
 
-#: calendar/widgets/mini_calendar.py:136
+#: calendar/widgets/mini_calendar.py:137
 msgid "Year"
 msgstr "Urtea"
 
@@ -673,97 +700,93 @@ msgstr[1] "%d minutu"
 msgid "Alarm in %s"
 msgstr "Alarma %s barru"
 
-#: clocks/clocks_app.py:131
-msgid "Alarms"
-msgstr "Alarmak"
-
-#: clocks/clocks_app.py:133
+#: clocks/clocks_app.py:138
 msgid "Add"
 msgstr "Gehitu"
 
-#: clocks/clocks_app.py:150
+#: clocks/clocks_app.py:155
 msgid "No alarms are set"
 msgstr "Ez da alarmarik ezarri"
 
-#: clocks/clocks_app.py:226
+#: clocks/clocks_app.py:231
 msgid "Alarms will not ring."
 msgstr "Alarmak ez du joko."
 
-#: clocks/clocks_app.py:249
+#: clocks/clocks_app.py:254
 #, python-format
 msgid "Could not load alarms: %s"
 msgstr "Ezin izan dira alarmak kargatu: %s"
 
-#: clocks/clocks_app.py:297 agent/agent.py:98 agent/agent.py:192
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
 msgid "Alarm"
 msgstr "Alarma"
 
-#: clocks/clocks_app.py:333
+#: clocks/clocks_app.py:346
 msgid "Could not update alarm"
 msgstr "Ezin izan da alarma eguneratu"
 
-#: clocks/clocks_app.py:358
+#: clocks/clocks_app.py:371
 msgid "New Alarm"
 msgstr "Alarma berria"
 
-#: clocks/clocks_app.py:408
+#: clocks/clocks_app.py:421
 msgid "Time"
 msgstr "Ordua"
 
-#: clocks/clocks_app.py:448 clocks/clocks_app.py:558
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
 #, python-format
 msgid "Every %s"
 msgstr "Maiztasuna: %s"
 
-#: clocks/clocks_app.py:459
+#: clocks/clocks_app.py:472
 msgid "Choose a date"
 msgstr "Aukeratu data"
 
-#: clocks/clocks_app.py:470
+#: clocks/clocks_app.py:483
 msgid "Clear date"
 msgstr "Garbitu data"
 
-#: clocks/clocks_app.py:488
+#: clocks/clocks_app.py:501
 msgid "Audio files"
 msgstr "Audio-fitxategiak"
 
-#: clocks/clocks_app.py:496
+#: clocks/clocks_app.py:509
 msgid "Choose a sound"
 msgstr "Aukeratu soinua"
 
-#: clocks/clocks_app.py:500
+#: clocks/clocks_app.py:513
 msgid "Select"
 msgstr "Hautatu"
 
-#: clocks/clocks_app.py:512
+#: clocks/clocks_app.py:525
 msgid "Play selected sound"
 msgstr "Erreproduzitu hautatutako soinua"
 
-#: clocks/clocks_app.py:518
+#: clocks/clocks_app.py:531
 msgid "Seconds between sounds"
 msgstr "Soinuen arteko segundoak"
 
-#: clocks/clocks_app.py:519
+#: clocks/clocks_app.py:532
 msgid "seconds"
 msgstr "segundo"
 
-#: clocks/clocks_app.py:537
+#: clocks/clocks_app.py:550
 msgid "Sound"
 msgstr "Soinua"
 
-#: clocks/clocks_app.py:556 clocks/clocks_app.py:660
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
 msgid "Every day"
 msgstr "Egunero"
 
-#: clocks/clocks_app.py:639
+#: clocks/clocks_app.py:652
 msgid "Could not delete alarm"
 msgstr "Ezin izan da alarma ezabatu"
 
-#: clocks/clocks_app.py:640
+#: clocks/clocks_app.py:653
 msgid "Could not save alarm"
 msgstr "Ezin izan da alarma gorde"
 
-#: clocks/clocks_app.py:707
+#: clocks/clocks_app.py:720
 msgid "Could not open alarm database"
 msgstr "Ezin izan da ireki alarmaren datu-basea"
 
@@ -780,8 +803,8 @@ msgid "Snooze"
 msgstr "Geroratu"
 
 #: agent/agent.py:212
-msgid "Open Clocks"
-msgstr "Ireki ordulariak"
+msgid "Open Alarms"
+msgstr "Ireki alarmak"
 
 #: agent/agent.py:215 agent/agent.py:285
 msgid "Dismiss"
@@ -809,30 +832,30 @@ msgid_plural "This event started %d minutes ago"
 msgstr[0] "Gertaera hau duela minutu %d hasi da"
 msgstr[1] "Gertaera hau duela %d minutu hasi da"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "MON"
 msgstr "AL."
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "TUE"
 msgstr "AR."
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "WED"
 msgstr "AZ."
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "THU"
 msgstr "OG."
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "FRI"
 msgstr "OR."
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SAT"
 msgstr "LR."
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SUN"
 msgstr "IG."

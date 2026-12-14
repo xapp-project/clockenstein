@@ -1,0 +1,861 @@
+# Slovenian translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
+"PO-Revision-Date: 2026-12-06 16:22+0000\n"
+"Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
+"Language-Team: Slovenian <sl@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: data/org.x.clockenstein.Calendar.desktop.in:2
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
+#: calendar/calendar_app.py:74 calendar/event_dialog.py:183
+#: calendar/event_dialog.py:190 calendar/main_window.py:36
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
+msgid "Calendar"
+msgstr "Koledar"
+
+#: data/org.x.clockenstein.Calendar.desktop.in:3
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:10
+msgid "Manage your events and appointments"
+msgstr "Upravljajte svoje dogodke in sestanke"
+
+#: data/org.x.clockenstein.Calendar.desktop.in:9
+msgid "calendar;event;appointment;Google;CalDAV;Nextcloud;"
+msgstr ""
+"koledar;dogodek;dogodki;srečanje;srečanja;seje;seja;sestanek;sestanki;Google;"
+"CalDAV;Nextcloud;"
+
+#: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
+msgstr "Alarmi"
+
+#: data/org.x.clockenstein.Clocks.desktop.in:3
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:10
+msgid "Set alarms"
+msgstr "Nastavi alarme"
+
+#: data/org.x.clockenstein.Clocks.desktop.in:9
+msgid "clock;alarm;wake;"
+msgstr "ura;alarm;zbujanje;"
+
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:12
+msgid ""
+"Clockenstein Calendar lets you manage multiple calendars. It supports local "
+"calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
+msgstr ""
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr "Ure"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
+msgid ""
+"Clockenstein Clocks lets you create one-off and repeating alarms, each with "
+"its own label and sound. Alarms ring even when the application is closed, "
+"since they are handled by the Clockenstein background service."
+msgstr ""
+
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
+msgid "AM"
+msgstr "dop."
+
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
+msgid "PM"
+msgstr "pop."
+
+#: calendar/event_dialog.py:103
+msgid "New Event"
+msgstr "Nov dogodek"
+
+#: calendar/event_dialog.py:103
+msgid "Event Details"
+msgstr "Podrobnosti dogodka"
+
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: calendar/event_dialog.py:121 calendar/preferences.py:16
+msgid "Close"
+msgstr "Zapri"
+
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
+msgid "Delete"
+msgstr "Izbriši"
+
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
+msgid "Save"
+msgstr "Shrani"
+
+#: calendar/event_dialog.py:144
+msgid "Birthday"
+msgstr "Rojstni dan"
+
+#: calendar/event_dialog.py:145
+msgid "Focus time"
+msgstr ""
+
+#: calendar/event_dialog.py:146
+msgid "From Gmail"
+msgstr "Iz Gmail-a"
+
+#: calendar/event_dialog.py:147
+msgid "Out of office"
+msgstr ""
+
+#: calendar/event_dialog.py:148
+msgid "Working location"
+msgstr ""
+
+#: calendar/event_dialog.py:153
+#, python-format
+msgid "This type of event (%s) cannot be edited."
+msgstr "Tovrstnega dogodka (%s) ni možno urejati."
+
+#: calendar/event_dialog.py:177
+msgid "Title"
+msgstr "Naziv"
+
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
+msgid "Local"
+msgstr "Krajevno"
+
+#: calendar/event_dialog.py:214 calendar/views/day_view.py:53
+#: calendar/views/day_view.py:329 calendar/views/week_view.py:62
+#: calendar/views/week_view.py:73
+msgid "All day"
+msgstr "Ves dan"
+
+#: calendar/event_dialog.py:220
+msgid "Start"
+msgstr "Začetek"
+
+#: calendar/event_dialog.py:230
+msgid "End"
+msgstr "Konec"
+
+#: calendar/event_dialog.py:251
+msgid "Location"
+msgstr "Kraj"
+
+#: calendar/event_dialog.py:254
+msgid "Optional"
+msgstr "Neobvezno"
+
+#: calendar/event_dialog.py:257
+msgid "Notes"
+msgstr "Opombe"
+
+#: calendar/event_dialog.py:383 calendar/event_dialog.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
+#: calendar/views/day_view.py:328 calendar/views/month_view.py:184
+#: calendar/views/month_view.py:330 calendar/views/month_view.py:345
+#: calendar/views/week_view.py:336
+msgid "Untitled"
+msgstr "Neimenovano"
+
+#: calendar/event_dialog.py:414 calendar/backends/google.py:291
+#, python-format
+msgid "The event dates are outside the sync range for %s."
+msgstr "Datuma dogodka sta izven obsega usklajevanja za %s."
+
+#: calendar/event_dialog.py:415
+msgid "this calendar"
+msgstr "ta koledar"
+
+#: calendar/event_dialog.py:424
+msgid "Saving…"
+msgstr "Poteka shranjevanje …"
+
+#: calendar/event_dialog.py:431 calendar/event_dialog.py:468
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
+#, python-format
+msgid "Error: %s"
+msgstr "Napaka: %s"
+
+#: calendar/event_dialog.py:481
+#, python-format
+msgid "Delete '%s'?"
+msgstr "Ali želite izbrisati »%s«?"
+
+#: calendar/event_dialog.py:483
+msgid "This event will be permanently deleted."
+msgstr "Ta dogodek bo trajno izbrisan."
+
+#: calendar/main_window.py:152 calendar/main_window.py:1364
+msgid "Synchronizing online calendars…"
+msgstr "Usklajevanje spletnih koledarjev ..."
+
+#: calendar/main_window.py:154 calendar/main_window.py:1366
+msgid "Synchronization finished"
+msgstr "Uskladitev je končana"
+
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
+msgid "The daemon is not running."
+msgstr ""
+
+#: calendar/main_window.py:161
+msgid "Synchronization and reminders may be unavailable."
+msgstr "Usklajevanje in opomniki morda ne bodo na voljo."
+
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
+msgid "The notification agent is not running."
+msgstr ""
+
+#: calendar/main_window.py:165
+msgid "Reminders may be unavailable."
+msgstr "Opomniki morda niso na voljo."
+
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
+msgid "Calendars"
+msgstr "Koledarji"
+
+#: calendar/main_window.py:206 calendar/preferences.py:15
+msgid "Preferences"
+msgstr "Nastavitve"
+
+#: calendar/main_window.py:210
+msgid "About"
+msgstr "O programu"
+
+#: calendar/main_window.py:216
+msgid "Main menu"
+msgstr "Glavni meni"
+
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
+msgid "Today"
+msgstr "Danes"
+
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
+msgid "Month"
+msgstr "Mesec"
+
+#: calendar/main_window.py:236
+msgid "Week"
+msgstr "Teden"
+
+#: calendar/main_window.py:237
+msgid "Day"
+msgstr "Dan"
+
+#: calendar/main_window.py:245
+msgid "New event (Ctrl+N)"
+msgstr "Nov dogodek (krmilka+N)"
+
+#: calendar/main_window.py:364
+msgid "A calendar application for Linux desktops"
+msgstr "Koledarski program za namizja Linux"
+
+#: calendar/main_window.py:388 calendar/main_window.py:1379
+msgid "Some online calendars are disconnected (read-only)."
+msgstr "Nekateri spletni koledarji niso povezani (samo za branje)."
+
+#: calendar/main_window.py:424
+#, python-format
+msgid "This date is outside the sync range for: %s. Events may be missing."
+msgstr ""
+"Ta datume je izven obsega usklajevanja za: %s. Dogodki morda manjkajo."
+
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
+msgid "Tomorrow"
+msgstr "Jutri"
+
+#: calendar/main_window.py:455
+msgid "Coming Up"
+msgstr ""
+
+#: calendar/main_window.py:465
+msgid "No upcoming events"
+msgstr "Ni prihajajočih dogodkov"
+
+#: calendar/main_window.py:527
+msgid "Online"
+msgstr ""
+
+#: calendar/main_window.py:527
+msgid "Offline, read only"
+msgstr ""
+
+#: calendar/main_window.py:528
+msgid "Sync every 2 hours"
+msgstr "Uskladi vsaki dve uri"
+
+#: calendar/main_window.py:529
+msgid "Sync every 15 minutes"
+msgstr "Uskladi vsakih 15 minut"
+
+#: calendar/main_window.py:543
+msgid "Sync range"
+msgstr "Obseg usklajevanja"
+
+#: calendar/main_window.py:543
+msgid "Status"
+msgstr "Stanje"
+
+#: calendar/main_window.py:544
+msgid "Reminders"
+msgstr "Opomniki"
+
+#: calendar/main_window.py:544
+msgid "Visible"
+msgstr "Vidno"
+
+#: calendar/main_window.py:544
+msgid "Actions"
+msgstr "Dejanja"
+
+#: calendar/main_window.py:571
+#, python-format
+msgid "Disconnect %s"
+msgstr "Prekini povezavo: %s"
+
+#: calendar/main_window.py:579
+msgid "Local calendars"
+msgstr "Krajevni koledarji"
+
+#: calendar/main_window.py:589
+msgid "My Calendars"
+msgstr "Moji koledarji"
+
+#: calendar/main_window.py:590
+msgid "Other Calendars"
+msgstr "Drugi koledarji"
+
+#: calendar/main_window.py:615
+msgid "Show this calendar"
+msgstr "Pokaži ta koledar"
+
+#: calendar/main_window.py:629
+msgid "Already synchronized less than 5 minutes ago"
+msgstr "Že usklajeno pred manj kot 5 minutami"
+
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
+msgid "Refresh this calendar"
+msgstr "Osveži ta koledar"
+
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
+msgid "Edit"
+msgstr "Uredi"
+
+#: calendar/main_window.py:667 calendar/main_window.py:877
+msgid "Remove"
+msgstr "Odstrani"
+
+#: calendar/main_window.py:712 calendar/main_window.py:716
+msgid "2 years ahead"
+msgstr "2 leti vnaprej"
+
+#: calendar/main_window.py:713
+msgid "1 year ahead"
+msgstr "1 leto vnaprej"
+
+#: calendar/main_window.py:714
+msgid "3 months ahead"
+msgstr "3 mesece vnaprej"
+
+#: calendar/main_window.py:715
+msgid "Too many events"
+msgstr "Preveč dogodkov"
+
+#: calendar/main_window.py:724
+msgid "Not synchronized"
+msgstr "Ni usklajeno"
+
+#: calendar/main_window.py:729
+msgid "just now"
+msgstr "pravkar"
+
+#: calendar/main_window.py:732
+msgid "1 minute ago"
+msgstr "pred 1 minuto"
+
+#: calendar/main_window.py:733
+#, python-format
+msgid "%d minutes ago"
+msgstr "pred %d minutami"
+
+#: calendar/main_window.py:736
+msgid "1 hour ago"
+msgstr "pred 1 uro"
+
+#: calendar/main_window.py:737
+#, python-format
+msgid "%d hours ago"
+msgstr "pred %d urami"
+
+#: calendar/main_window.py:740
+msgid "1 day ago"
+msgstr "pred enim dnevom"
+
+#: calendar/main_window.py:741
+#, python-format
+msgid "%d days ago"
+msgstr "pred %d dnevi"
+
+#: calendar/main_window.py:742
+#, python-format
+msgid "Last sync: %s"
+msgstr "Zadnja uskladitev: %s"
+
+#: calendar/main_window.py:743
+msgid "Not synced yet"
+msgstr "Še ni usklajeno"
+
+#: calendar/main_window.py:762
+msgid "Add a New Calendar…"
+msgstr "Dodaj nov koledar ..."
+
+#: calendar/main_window.py:802
+msgid "CalDAV (Nextcloud, Memotoo, etc.)"
+msgstr "CalDAV (Nextcloud, Memotoo itn.)"
+
+#: calendar/main_window.py:819
+msgid "Edit Calendar"
+msgstr "Uredi koledar"
+
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
+msgid "Name"
+msgstr "Ime"
+
+#: calendar/main_window.py:834 calendar/main_window.py:969
+msgid "Color"
+msgstr "Barva"
+
+#: calendar/main_window.py:868 calendar/store.py:77
+msgid "At least one local calendar is required"
+msgstr ""
+
+#: calendar/main_window.py:875
+#, python-format
+msgid "Remove %s?"
+msgstr "Ali želite odstraniti %s?"
+
+#: calendar/main_window.py:878
+msgid "All the events from this calendar will be permanently removed."
+msgstr "Vsi dogodki tega koledarja bodo trajno odstranjeni."
+
+#: calendar/main_window.py:897 calendar/main_window.py:932
+#, python-format
+msgid "Refresh requested for %s…"
+msgstr ""
+
+#: calendar/main_window.py:914
+msgid "Remind me about events in this calendar"
+msgstr "Spomni me o dogodkih na tem koledarju"
+
+#: calendar/main_window.py:931
+msgid "Refresh requested"
+msgstr "Zahtevana je osvežitev"
+
+#: calendar/main_window.py:954
+#, python-format
+msgid "Could not request refresh: %s"
+msgstr "Osvežitve ni možno zahtevati: %s"
+
+#: calendar/main_window.py:957
+msgid "New Calendar"
+msgstr "Nov koledar"
+
+#: calendar/main_window.py:958
+msgid "Create"
+msgstr "Ustvari"
+
+#: calendar/main_window.py:988
+msgid "No Google accounts were found in Online Accounts."
+msgstr ""
+
+#: calendar/main_window.py:993
+msgid "Google Account"
+msgstr "Račun Google"
+
+#: calendar/main_window.py:995 calendar/main_window.py:1076
+msgid "Connect"
+msgstr "Poveži"
+
+#: calendar/main_window.py:1000
+msgid "Choose an account"
+msgstr "Izberite račun"
+
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
+msgid "Connecting…"
+msgstr "Vzpostavljanje povezave …"
+
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
+msgid "Requesting initial synchronization…"
+msgstr "Zahtevanje začetnega usklajevanja ..."
+
+#: calendar/main_window.py:1047
+msgid "Could not connect the Google account"
+msgstr "Z računom Google se ni možno povezati"
+
+#: calendar/main_window.py:1063
+msgid "Could not connect to the CalDAV server"
+msgstr "S strežnikom CalDAV se ni možno povezati"
+
+#: calendar/main_window.py:1085
+msgid "Server URL"
+msgstr "URL strežnika"
+
+#: calendar/main_window.py:1085
+msgid "Username"
+msgstr "Uporabniško ime"
+
+#: calendar/main_window.py:1085
+msgid "Password"
+msgstr "Geslo"
+
+#: calendar/main_window.py:1119
+#, python-format
+msgid "Disconnect %s?"
+msgstr ""
+
+#: calendar/main_window.py:1122
+msgid ""
+"This online calendar will be disconnected and removed from the application."
+msgstr ""
+
+#: calendar/main_window.py:1326
+msgid "Connecting to online calendars…"
+msgstr ""
+
+#: calendar/preferences.py:24
+msgid "First day of the week"
+msgstr "Prvi dan tedna"
+
+#: calendar/preferences.py:29 calendar/preferences.py:45
+msgid "Use locale default"
+msgstr "Uporabi privzete področne nastavitve"
+
+#: calendar/preferences.py:40
+msgid "Time format"
+msgstr "Oblika zapisa časa"
+
+#: calendar/preferences.py:46
+msgid "12-hour clock"
+msgstr "12-urna"
+
+#: calendar/preferences.py:47
+msgid "24-hour clock"
+msgstr "24-urna"
+
+#: calendar/preferences.py:54
+msgid "Show week numbers"
+msgstr "Pokaži številke tednov"
+
+#: calendar/store.py:50
+msgid "Personal"
+msgstr "Osebno"
+
+#: calendar/store.py:110
+#, python-format
+msgid "Unknown event %s"
+msgstr "Neznan dogodek %s"
+
+#: calendar/backends/caldav.py:61
+msgid "A username and password are required"
+msgstr "Zahtevana sta uporabniško ime in geslo"
+
+#: calendar/backends/caldav.py:63
+msgid "Contacting CalDAV server…"
+msgstr ""
+
+#: calendar/backends/caldav.py:99 calendar/backends/caldav.py:207
+msgid "Password not found in the keyring"
+msgstr ""
+
+#: calendar/backends/caldav.py:169
+msgid "The event has no CalDAV resource URL"
+msgstr ""
+
+#: calendar/backends/caldav.py:218
+msgid "This CalDAV account is offline. It is now read-only."
+msgstr ""
+
+#: calendar/backends/caldav.py:283
+#, python-format
+msgid "Calendar CalDAV password for %s"
+msgstr ""
+
+#: calendar/backends/caldav.py:285
+msgid "Could not save the password in the keyring"
+msgstr ""
+
+#: calendar/backends/caldav.py:327
+msgid "A server URL is required"
+msgstr "Zahtevan je URL strežnika"
+
+#: calendar/backends/caldav.py:331
+msgid "CalDAV server URLs must use HTTP or HTTPS"
+msgstr ""
+
+#: calendar/backends/google.py:66
+msgid "Waiting for Google authorization…"
+msgstr ""
+
+#: calendar/backends/google.py:73
+msgid "Authorization received • Contacting Google Calendar…"
+msgstr ""
+
+#: calendar/backends/google.py:76 calendar/backends/google.py:119
+msgid "Loading your Google calendars…"
+msgstr "Nalaganje vaših koledarjev Google ..."
+
+#: calendar/backends/google.py:80 calendar/backends/google.py:123
+msgid "Google did not return a primary calendar"
+msgstr "Google ni vrnil primarnega koledarja"
+
+#: calendar/backends/google.py:116
+msgid "Requesting authorization from Online Accounts…"
+msgstr ""
+
+#: calendar/backends/google.py:263 calendar/backends/google.py:274
+msgid "This Google account is offline."
+msgstr "Ta račun Google ni povezan."
+
+#: calendar/backends/google.py:287
+msgid "Google calendar not found."
+msgstr "Koledarja Google ni možno najti."
+
+#: calendar/backends/google.py:319
+msgid "authorization expired"
+msgstr ""
+
+#: calendar/backends/google.py:333
+msgid "The gir1.2-goa-1.0 package is missing"
+msgstr "Paket gir1.2-goa-1.0 manjka"
+
+#: calendar/backends/google.py:344
+#, python-format
+msgid "Could not contact Online Accounts: %s"
+msgstr ""
+
+#: calendar/backends/google.py:351
+msgid "The selected Online Account is unavailable"
+msgstr "Izbrani spletni račun ni na voljo"
+
+#: calendar/backends/google.py:363
+msgid "Online Accounts returned no access token"
+msgstr ""
+
+#: calendar/backends/google.py:368
+#, python-format
+msgid "Could not obtain Google authorization: %s"
+msgstr ""
+
+#: calendar/views/month_view.py:264
+#, python-format
+msgid "+%d more"
+msgstr "+%d dodatnih"
+
+#: calendar/widgets/mini_calendar.py:137
+msgid "Year"
+msgstr "Leto"
+
+#: clocks/clocks_app.py:108
+#, python-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d ur"
+msgstr[1] "%d ura"
+msgstr[2] "%d uri"
+msgstr[3] "%d ure"
+
+#: clocks/clocks_app.py:110 agent/agent.py:181
+#, python-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minut"
+msgstr[1] "%d minuta"
+msgstr[2] "%d minuti"
+msgstr[3] "%d minute"
+
+#: clocks/clocks_app.py:111
+#, python-format
+msgid "Alarm in %s"
+msgstr "Alarm čez %s"
+
+#: clocks/clocks_app.py:138
+msgid "Add"
+msgstr "Dodaj"
+
+#: clocks/clocks_app.py:155
+msgid "No alarms are set"
+msgstr "Noben alarm ni nastavljen"
+
+#: clocks/clocks_app.py:231
+msgid "Alarms will not ring."
+msgstr "Alarmi ne bodo zvonili."
+
+#: clocks/clocks_app.py:254
+#, python-format
+msgid "Could not load alarms: %s"
+msgstr "Alarmov ni možno naložiti: %s"
+
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
+msgid "Alarm"
+msgstr "Alarm"
+
+#: clocks/clocks_app.py:346
+msgid "Could not update alarm"
+msgstr "Alarma ni možno posodobiti"
+
+#: clocks/clocks_app.py:371
+msgid "New Alarm"
+msgstr "Nov alarm"
+
+#: clocks/clocks_app.py:421
+msgid "Time"
+msgstr "Čas"
+
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
+#, python-format
+msgid "Every %s"
+msgstr "Vsakih %s"
+
+#: clocks/clocks_app.py:472
+msgid "Choose a date"
+msgstr "Izberite datum"
+
+#: clocks/clocks_app.py:483
+msgid "Clear date"
+msgstr "Počisti datum"
+
+#: clocks/clocks_app.py:501
+msgid "Audio files"
+msgstr "Zvočne datoteke"
+
+#: clocks/clocks_app.py:509
+msgid "Choose a sound"
+msgstr "Izberite zvok"
+
+#: clocks/clocks_app.py:513
+msgid "Select"
+msgstr ""
+
+#: clocks/clocks_app.py:525
+msgid "Play selected sound"
+msgstr "Predvajaj izbrani zvok"
+
+#: clocks/clocks_app.py:531
+msgid "Seconds between sounds"
+msgstr "Sekund med zvoki"
+
+#: clocks/clocks_app.py:532
+msgid "seconds"
+msgstr "s"
+
+#: clocks/clocks_app.py:550
+msgid "Sound"
+msgstr "Zvok"
+
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
+msgid "Every day"
+msgstr "Vsak dan"
+
+#: clocks/clocks_app.py:652
+msgid "Could not delete alarm"
+msgstr "Alarma ni možno izbrisati"
+
+#: clocks/clocks_app.py:653
+msgid "Could not save alarm"
+msgstr "Alarma ni možno shraniti"
+
+#: clocks/clocks_app.py:720
+msgid "Could not open alarm database"
+msgstr "Zbirko podatkov alarmov ni možno odpreti"
+
+#: agent/agent.py:25
+msgid "Calendar Event"
+msgstr "Dogodek v koledarju"
+
+#: agent/agent.py:123
+msgid "Mute"
+msgstr "Nemo"
+
+#: agent/agent.py:172
+msgid "Snooze"
+msgstr "Dremež"
+
+#: agent/agent.py:212
+msgid "Open Alarms"
+msgstr "Odpri alarme"
+
+#: agent/agent.py:215 agent/agent.py:285
+msgid "Dismiss"
+msgstr "Opusti"
+
+#: agent/agent.py:279
+msgid "Open Calendar"
+msgstr "Odpri koledar"
+
+#: agent/agent.py:548
+#, python-format
+msgid "Starts in %d minute"
+msgid_plural "Starts in %d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: agent/agent.py:551
+msgid "Starts now"
+msgstr "Se začne zdaj"
+
+#: agent/agent.py:554
+#, python-format
+msgid "This event started %d minute ago"
+msgid_plural "This event started %d minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: clockenstein/formatting.py:12
+msgid "MON"
+msgstr "PO"
+
+#: clockenstein/formatting.py:12
+msgid "TUE"
+msgstr "TO"
+
+#: clockenstein/formatting.py:12
+msgid "WED"
+msgstr "SR"
+
+#: clockenstein/formatting.py:12
+msgid "THU"
+msgstr "ČE"
+
+#: clockenstein/formatting.py:12
+msgid "FRI"
+msgstr "PE"
+
+#: clockenstein/formatting.py:12
+msgid "SAT"
+msgstr "SO"
+
+#: clockenstein/formatting.py:12
+msgid "SUN"
+msgstr "NE"

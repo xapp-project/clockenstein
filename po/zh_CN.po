@@ -7,26 +7,28 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-09-23 13:47+0100\n"
-"PO-Revision-Date: 2026-10-10 12:19+0000\n"
+"POT-Creation-Date: 2026-12-04 13:51+0000\n"
+"PO-Revision-Date: 2026-12-05 07:27+0000\n"
 "Last-Translator: 张鹏 <scbeta@qq.com>\n"
 "Language-Team: Chinese (Simplified) <zh_CN@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.clockenstein.Calendar.desktop.in:2 calendar/calendar_app.py:74
-#: calendar/event_dialog.py:178 calendar/event_dialog.py:185
-#: calendar/main_window.py:35 calendar/main_window.py:193 calendar/store.py:60
-#: calendar/store.py:72 calendar/backends/caldav.py:296
-#: calendar/backends/caldav.py:298
+#: data/org.x.clockenstein.Calendar.desktop.in:2
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:9
+#: calendar/calendar_app.py:74 calendar/event_dialog.py:183
+#: calendar/event_dialog.py:190 calendar/main_window.py:36
+#: calendar/main_window.py:199 calendar/store.py:60 calendar/store.py:72
+#: calendar/backends/caldav.py:303 calendar/backends/caldav.py:305
 msgid "Calendar"
 msgstr "日历"
 
 #: data/org.x.clockenstein.Calendar.desktop.in:3
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:10
 msgid "Manage your events and appointments"
 msgstr "管理您的活动和预约"
 
@@ -35,11 +37,12 @@ msgid "calendar;event;appointment;Google;CalDAV;Nextcloud;"
 msgstr "日历；事件；预约；谷歌；CalDAV；Nextcloud；"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:2 clocks/clocks_app.py:116
-#: clocks/clocks_app.py:720
-msgid "Clocks"
-msgstr "时钟"
+#: clocks/clocks_app.py:136 clocks/clocks_app.py:733
+msgid "Alarms"
+msgstr "闹钟"
 
 #: data/org.x.clockenstein.Clocks.desktop.in:3
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:10
 msgid "Set alarms"
 msgstr "设置闹钟"
 
@@ -47,476 +50,496 @@ msgstr "设置闹钟"
 msgid "clock;alarm;wake;"
 msgstr "时钟;闹钟;唤醒;"
 
-#: calendar/event_dialog.py:79 clocks/clocks_app.py:418
+#: data/org.x.clockenstein.Calendar.metainfo.xml.in:12
+msgid ""
+"Clockenstein Calendar lets you manage multiple calendars. It supports local "
+"calendars, Google Calendars and CalDAV (Nextcloud, Memotoo etc.)."
+msgstr ""
+"Clockenstein 日历让您管理多个日历。它支持本地日历、Google 日历和 CalDAV（Nextcloud、Memotoo 等）。"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:9
+msgid "Clocks"
+msgstr "时钟"
+
+#: data/org.x.clockenstein.Clocks.metainfo.xml.in:12
+msgid ""
+"Clockenstein Clocks lets you create one-off and repeating alarms, each with "
+"its own label and sound. Alarms ring even when the application is closed, "
+"since they are handled by the Clockenstein background service."
+msgstr ""
+"Clockenstein Clocks 允许您创建一次性和重复闹钟，每个闹钟都有其独立的标签和声音。即使应用程序关闭，闹钟仍会响铃，因为它们由 "
+"Clockenstein 后台服务处理。"
+
+#: calendar/event_dialog.py:82 clocks/clocks_app.py:431
 msgid "AM"
 msgstr "上午"
 
-#: calendar/event_dialog.py:80 clocks/clocks_app.py:419
+#: calendar/event_dialog.py:83 clocks/clocks_app.py:432
 msgid "PM"
 msgstr "下午"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "New Event"
 msgstr "新建事件"
 
-#: calendar/event_dialog.py:99
+#: calendar/event_dialog.py:103
 msgid "Event Details"
 msgstr "事件详情"
 
-#: calendar/event_dialog.py:116 calendar/main_window.py:813
-#: calendar/main_window.py:951 calendar/main_window.py:987
-#: calendar/main_window.py:1069 clocks/clocks_app.py:361
-#: clocks/clocks_app.py:499
+#: calendar/event_dialog.py:121 calendar/main_window.py:820
+#: calendar/main_window.py:958 calendar/main_window.py:994
+#: calendar/main_window.py:1076 clocks/clocks_app.py:374
+#: clocks/clocks_app.py:512
 msgid "Cancel"
 msgstr "取消"
 
-#: calendar/event_dialog.py:116 calendar/preferences.py:16
+#: calendar/event_dialog.py:121 calendar/preferences.py:16
 msgid "Close"
 msgstr "关闭"
 
-#: calendar/event_dialog.py:118 clocks/clocks_app.py:363
+#: calendar/event_dialog.py:123 clocks/clocks_app.py:376
 msgid "Delete"
 msgstr "删除"
 
-#: calendar/event_dialog.py:123 calendar/main_window.py:813
-#: clocks/clocks_app.py:365
+#: calendar/event_dialog.py:128 calendar/main_window.py:820
+#: clocks/clocks_app.py:378
 msgid "Save"
 msgstr "保存"
 
-#: calendar/event_dialog.py:139
+#: calendar/event_dialog.py:144
 msgid "Birthday"
 msgstr "生日"
 
-#: calendar/event_dialog.py:140
+#: calendar/event_dialog.py:145
 msgid "Focus time"
 msgstr "专注时间"
 
-#: calendar/event_dialog.py:141
+#: calendar/event_dialog.py:146
 msgid "From Gmail"
 msgstr "来自Gmail"
 
-#: calendar/event_dialog.py:142
+#: calendar/event_dialog.py:147
 msgid "Out of office"
 msgstr "不在办公室"
 
-#: calendar/event_dialog.py:143
+#: calendar/event_dialog.py:148
 msgid "Working location"
 msgstr "工作地点"
 
-#: calendar/event_dialog.py:148
+#: calendar/event_dialog.py:153
 #, python-format
 msgid "This type of event (%s) cannot be edited."
 msgstr "这种类型的事件（%s）不能被编辑。"
 
-#: calendar/event_dialog.py:172
+#: calendar/event_dialog.py:177
 msgid "Title"
 msgstr "标题"
 
-#: calendar/event_dialog.py:182 calendar/main_window.py:507
-#: calendar/main_window.py:793
+#: calendar/event_dialog.py:187 calendar/main_window.py:514
+#: calendar/main_window.py:800
 msgid "Local"
 msgstr "本地"
 
-#: calendar/event_dialog.py:206 calendar/views/day_view.py:53
-#: calendar/views/day_view.py:329 calendar/views/week_view.py:61
-#: calendar/views/week_view.py:72
+#: calendar/event_dialog.py:214 calendar/views/day_view.py:53
+#: calendar/views/day_view.py:329 calendar/views/week_view.py:62
+#: calendar/views/week_view.py:73
 msgid "All day"
 msgstr "全天"
 
-#: calendar/event_dialog.py:212
+#: calendar/event_dialog.py:220
 msgid "Start"
 msgstr "启动"
 
-#: calendar/event_dialog.py:222
+#: calendar/event_dialog.py:230
 msgid "End"
 msgstr "结束"
 
-#: calendar/event_dialog.py:243
+#: calendar/event_dialog.py:251
 msgid "Location"
 msgstr "地点"
 
-#: calendar/event_dialog.py:246
+#: calendar/event_dialog.py:254
 msgid "Optional"
 msgstr "可选"
 
-#: calendar/event_dialog.py:249
+#: calendar/event_dialog.py:257
 msgid "Notes"
 msgstr "备注"
 
-#: calendar/event_dialog.py:368 calendar/event_dialog.py:465
-#: calendar/main_window.py:482 calendar/backends/google.py:480
-#: calendar/views/day_view.py:328 calendar/views/month_view.py:183
-#: calendar/views/month_view.py:329 calendar/views/month_view.py:344
-#: calendar/views/week_view.py:337
+#: calendar/event_dialog.py:383 calendar/event_dialog.py:481
+#: calendar/main_window.py:489 calendar/backends/google.py:481
+#: calendar/views/day_view.py:328 calendar/views/month_view.py:184
+#: calendar/views/month_view.py:330 calendar/views/month_view.py:345
+#: calendar/views/week_view.py:336
 msgid "Untitled"
 msgstr "无标题"
 
-#: calendar/event_dialog.py:399 calendar/backends/google.py:291
+#: calendar/event_dialog.py:414 calendar/backends/google.py:291
 #, python-format
 msgid "The event dates are outside the sync range for %s."
 msgstr "事件日期超出了 %s 的同步范围。"
 
-#: calendar/event_dialog.py:400
+#: calendar/event_dialog.py:415
 msgid "this calendar"
 msgstr "这个日历"
 
-#: calendar/event_dialog.py:409
+#: calendar/event_dialog.py:424
 msgid "Saving…"
 msgstr "正在保存…"
 
-#: calendar/event_dialog.py:416 calendar/event_dialog.py:453
-#: calendar/event_dialog.py:476 calendar/main_window.py:715
+#: calendar/event_dialog.py:431 calendar/event_dialog.py:468
+#: calendar/event_dialog.py:492 calendar/main_window.py:722
 #, python-format
 msgid "Error: %s"
 msgstr "错误: %s"
 
-#: calendar/event_dialog.py:465
+#: calendar/event_dialog.py:481
 #, python-format
 msgid "Delete '%s'?"
 msgstr "删除“%s”？"
 
-#: calendar/event_dialog.py:467
+#: calendar/event_dialog.py:483
 msgid "This event will be permanently deleted."
 msgstr "这个活动将被永久删除。"
 
-#: calendar/main_window.py:146 calendar/main_window.py:1351
+#: calendar/main_window.py:152 calendar/main_window.py:1364
 msgid "Synchronizing online calendars…"
 msgstr "正在同步在线日历..."
 
-#: calendar/main_window.py:148 calendar/main_window.py:1353
+#: calendar/main_window.py:154 calendar/main_window.py:1366
 msgid "Synchronization finished"
 msgstr "同步已完成"
 
-#: calendar/main_window.py:154 clocks/clocks_app.py:220
+#: calendar/main_window.py:160 clocks/clocks_app.py:225
 msgid "The daemon is not running."
 msgstr "守护进程没有运行。"
 
-#: calendar/main_window.py:155
+#: calendar/main_window.py:161
 msgid "Synchronization and reminders may be unavailable."
 msgstr "同步和提醒可能无法使用。"
 
-#: calendar/main_window.py:158 clocks/clocks_app.py:222
+#: calendar/main_window.py:164 clocks/clocks_app.py:227
 msgid "The notification agent is not running."
 msgstr "通知代理没有运行。"
 
-#: calendar/main_window.py:159
+#: calendar/main_window.py:165
 msgid "Reminders may be unavailable."
 msgstr "提醒可能无法使用。"
 
-#: calendar/main_window.py:197 calendar/main_window.py:302
-#: calendar/main_window.py:754
+#: calendar/main_window.py:203 calendar/main_window.py:308
+#: calendar/main_window.py:761
 msgid "Calendars"
 msgstr "日历"
 
-#: calendar/main_window.py:200 calendar/preferences.py:15
+#: calendar/main_window.py:206 calendar/preferences.py:15
 msgid "Preferences"
 msgstr "首选项"
 
-#: calendar/main_window.py:204
+#: calendar/main_window.py:210
 msgid "About"
 msgstr "关于"
 
-#: calendar/main_window.py:210
+#: calendar/main_window.py:216
 msgid "Main menu"
 msgstr "主菜单"
 
-#: calendar/main_window.py:220 calendar/main_window.py:447
-#: clocks/clocks_app.py:687
+#: calendar/main_window.py:226 calendar/main_window.py:453
+#: clocks/clocks_app.py:700
 msgid "Today"
 msgstr "今天"
 
-#: calendar/main_window.py:230 calendar/widgets/mini_calendar.py:130
+#: calendar/main_window.py:236 calendar/widgets/mini_calendar.py:131
 msgid "Month"
 msgstr "月"
 
-#: calendar/main_window.py:230
+#: calendar/main_window.py:236
 msgid "Week"
 msgstr "周"
 
-#: calendar/main_window.py:231
+#: calendar/main_window.py:237
 msgid "Day"
 msgstr "日"
 
-#: calendar/main_window.py:239
+#: calendar/main_window.py:245
 msgid "New event (Ctrl+N)"
 msgstr "新建事件 (Ctrl N)"
 
-#: calendar/main_window.py:358
+#: calendar/main_window.py:364
 msgid "A calendar application for Linux desktops"
 msgstr "一款适用于 Linux 桌面的日历应用"
 
-#: calendar/main_window.py:382 calendar/main_window.py:1366
+#: calendar/main_window.py:388 calendar/main_window.py:1379
 msgid "Some online calendars are disconnected (read-only)."
 msgstr "有些在线日历是断开连接的（只读）。"
 
-#: calendar/main_window.py:418
+#: calendar/main_window.py:424
 #, python-format
 msgid "This date is outside the sync range for: %s. Events may be missing."
 msgstr "这个日期不在 %s 的同步范围内。活动可能会丢失。"
 
-#: calendar/main_window.py:448 clocks/clocks_app.py:689
+#: calendar/main_window.py:454 clocks/clocks_app.py:702
 msgid "Tomorrow"
 msgstr "明天"
 
-#: calendar/main_window.py:449
+#: calendar/main_window.py:455
 msgid "Coming Up"
 msgstr "即将到来"
 
-#: calendar/main_window.py:459
+#: calendar/main_window.py:465
 msgid "No upcoming events"
 msgstr "没有即将发生的活动"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Online"
 msgstr "在线"
 
-#: calendar/main_window.py:520
+#: calendar/main_window.py:527
 msgid "Offline, read only"
 msgstr "离线，只读"
 
-#: calendar/main_window.py:521
+#: calendar/main_window.py:528
 msgid "Sync every 2 hours"
 msgstr "每2小时同步一次"
 
-#: calendar/main_window.py:522
+#: calendar/main_window.py:529
 msgid "Sync every 15 minutes"
 msgstr "每15分钟同步一次"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Sync range"
 msgstr "同步范围"
 
-#: calendar/main_window.py:536
+#: calendar/main_window.py:543
 msgid "Status"
 msgstr "状态"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Reminders"
 msgstr "提醒事项"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Visible"
 msgstr "可见"
 
-#: calendar/main_window.py:537
+#: calendar/main_window.py:544
 msgid "Actions"
 msgstr "动作"
 
-#: calendar/main_window.py:564
+#: calendar/main_window.py:571
 #, python-format
 msgid "Disconnect %s"
 msgstr "断开与 %s 的连接"
 
-#: calendar/main_window.py:572
+#: calendar/main_window.py:579
 msgid "Local calendars"
 msgstr "本地日历"
 
-#: calendar/main_window.py:582
+#: calendar/main_window.py:589
 msgid "My Calendars"
 msgstr "我的日历"
 
-#: calendar/main_window.py:583
+#: calendar/main_window.py:590
 msgid "Other Calendars"
 msgstr "其它日历"
 
-#: calendar/main_window.py:608
+#: calendar/main_window.py:615
 msgid "Show this calendar"
 msgstr "显示这个日历"
 
-#: calendar/main_window.py:622
+#: calendar/main_window.py:629
 msgid "Already synchronized less than 5 minutes ago"
 msgstr "已经在5分钟之内同步过了"
 
-#: calendar/main_window.py:630 calendar/main_window.py:680
-#: calendar/main_window.py:946
+#: calendar/main_window.py:637 calendar/main_window.py:687
+#: calendar/main_window.py:953
 msgid "Refresh this calendar"
 msgstr "刷新这个日历"
 
-#: calendar/main_window.py:651 clocks/clocks_app.py:317
-#: clocks/clocks_app.py:358
+#: calendar/main_window.py:658 clocks/clocks_app.py:330
+#: clocks/clocks_app.py:371
 msgid "Edit"
 msgstr "编辑"
 
-#: calendar/main_window.py:660 calendar/main_window.py:870
+#: calendar/main_window.py:667 calendar/main_window.py:877
 msgid "Remove"
 msgstr "移除"
 
-#: calendar/main_window.py:705 calendar/main_window.py:709
+#: calendar/main_window.py:712 calendar/main_window.py:716
 msgid "2 years ahead"
 msgstr "2年后"
 
-#: calendar/main_window.py:706
+#: calendar/main_window.py:713
 msgid "1 year ahead"
 msgstr "1年后"
 
-#: calendar/main_window.py:707
+#: calendar/main_window.py:714
 msgid "3 months ahead"
 msgstr "3个月后"
 
-#: calendar/main_window.py:708
+#: calendar/main_window.py:715
 msgid "Too many events"
 msgstr "太多活动了"
 
-#: calendar/main_window.py:717
+#: calendar/main_window.py:724
 msgid "Not synchronized"
 msgstr "尚未同步"
 
-#: calendar/main_window.py:722
+#: calendar/main_window.py:729
 msgid "just now"
 msgstr "刚刚"
 
-#: calendar/main_window.py:725
+#: calendar/main_window.py:732
 msgid "1 minute ago"
 msgstr "1 分钟前"
 
-#: calendar/main_window.py:726
+#: calendar/main_window.py:733
 #, python-format
 msgid "%d minutes ago"
 msgstr "%d 分钟之前"
 
-#: calendar/main_window.py:729
+#: calendar/main_window.py:736
 msgid "1 hour ago"
 msgstr "1小时前"
 
-#: calendar/main_window.py:730
+#: calendar/main_window.py:737
 #, python-format
 msgid "%d hours ago"
 msgstr "%d 小时前"
 
-#: calendar/main_window.py:733
+#: calendar/main_window.py:740
 msgid "1 day ago"
 msgstr "1 天前"
 
-#: calendar/main_window.py:734
+#: calendar/main_window.py:741
 #, python-format
 msgid "%d days ago"
 msgstr "%d 天前"
 
-#: calendar/main_window.py:735
+#: calendar/main_window.py:742
 #, python-format
 msgid "Last sync: %s"
 msgstr "上次同步: %s"
 
-#: calendar/main_window.py:736
+#: calendar/main_window.py:743
 msgid "Not synced yet"
 msgstr "尚未同步"
 
-#: calendar/main_window.py:755
+#: calendar/main_window.py:762
 msgid "Add a New Calendar…"
 msgstr "添加一个新日历..."
 
-#: calendar/main_window.py:795
+#: calendar/main_window.py:802
 msgid "CalDAV (Nextcloud, Memotoo, etc.)"
 msgstr "CalDAV (Nextcloud, Memotoo, 等)"
 
-#: calendar/main_window.py:812
+#: calendar/main_window.py:819
 msgid "Edit Calendar"
 msgstr "编辑日历"
 
-#: calendar/main_window.py:821 calendar/main_window.py:960
-#: clocks/clocks_app.py:382
+#: calendar/main_window.py:828 calendar/main_window.py:967
+#: clocks/clocks_app.py:395
 msgid "Name"
 msgstr "名称"
 
-#: calendar/main_window.py:827 calendar/main_window.py:962
+#: calendar/main_window.py:834 calendar/main_window.py:969
 msgid "Color"
 msgstr "颜色"
 
-#: calendar/main_window.py:861 calendar/store.py:77
+#: calendar/main_window.py:868 calendar/store.py:77
 msgid "At least one local calendar is required"
 msgstr "至少需要有一个本地日历"
 
-#: calendar/main_window.py:868
+#: calendar/main_window.py:875
 #, python-format
 msgid "Remove %s?"
 msgstr "移除 %s？"
 
-#: calendar/main_window.py:871
+#: calendar/main_window.py:878
 msgid "All the events from this calendar will be permanently removed."
 msgstr "这个日历上的所有事件将被永久删除。"
 
-#: calendar/main_window.py:890 calendar/main_window.py:925
+#: calendar/main_window.py:897 calendar/main_window.py:932
 #, python-format
 msgid "Refresh requested for %s…"
 msgstr "已为'%s'请求刷新"
 
-#: calendar/main_window.py:907
+#: calendar/main_window.py:914
 msgid "Remind me about events in this calendar"
 msgstr "提醒我这个日历里的活动"
 
-#: calendar/main_window.py:924
+#: calendar/main_window.py:931
 msgid "Refresh requested"
 msgstr "已请求刷新"
 
-#: calendar/main_window.py:947
+#: calendar/main_window.py:954
 #, python-format
 msgid "Could not request refresh: %s"
 msgstr "无法请求刷新: %s"
 
-#: calendar/main_window.py:950
+#: calendar/main_window.py:957
 msgid "New Calendar"
 msgstr "新建日历"
 
-#: calendar/main_window.py:951
+#: calendar/main_window.py:958
 msgid "Create"
 msgstr "创建"
 
-#: calendar/main_window.py:981
+#: calendar/main_window.py:988
 msgid "No Google accounts were found in Online Accounts."
 msgstr "在在线账户中未找到 Google 账号。"
 
-#: calendar/main_window.py:986
+#: calendar/main_window.py:993
 msgid "Google Account"
 msgstr "谷歌账户"
 
-#: calendar/main_window.py:988 calendar/main_window.py:1069
+#: calendar/main_window.py:995 calendar/main_window.py:1076
 msgid "Connect"
 msgstr "连接"
 
-#: calendar/main_window.py:993
+#: calendar/main_window.py:1000
 msgid "Choose an account"
 msgstr "选择账户"
 
-#: calendar/main_window.py:1007 calendar/main_window.py:1011
-#: calendar/main_window.py:1088
+#: calendar/main_window.py:1014 calendar/main_window.py:1018
+#: calendar/main_window.py:1095
 msgid "Connecting…"
 msgstr "正在连接…"
 
-#: calendar/main_window.py:1023 calendar/main_window.py:1101
+#: calendar/main_window.py:1030 calendar/main_window.py:1108
 msgid "Requesting initial synchronization…"
 msgstr "正在请求初始同步…"
 
-#: calendar/main_window.py:1040
+#: calendar/main_window.py:1047
 msgid "Could not connect the Google account"
 msgstr "无法连接谷歌账号"
 
-#: calendar/main_window.py:1056
+#: calendar/main_window.py:1063
 msgid "Could not connect to the CalDAV server"
 msgstr "无法连接到 CalDAV 服务器"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Server URL"
 msgstr "服务器 URL"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Username"
 msgstr "用户名"
 
-#: calendar/main_window.py:1078
+#: calendar/main_window.py:1085
 msgid "Password"
 msgstr "密码"
 
-#: calendar/main_window.py:1112
+#: calendar/main_window.py:1119
 #, python-format
 msgid "Disconnect %s?"
 msgstr "断开'%s'？"
 
-#: calendar/main_window.py:1115
+#: calendar/main_window.py:1122
 msgid ""
 "This online calendar will be disconnected and removed from the application."
 msgstr "这个在线日历将会被断开连接并从应用中移除。"
 
-#: calendar/main_window.py:1313
+#: calendar/main_window.py:1326
 msgid "Connecting to online calendars…"
 msgstr "正在连接在线日历…"
 
@@ -553,40 +576,40 @@ msgstr "个人"
 msgid "Unknown event %s"
 msgstr "未知活动'%s'"
 
-#: calendar/backends/caldav.py:58
+#: calendar/backends/caldav.py:61
 msgid "A username and password are required"
 msgstr "需要用户名和密码"
 
-#: calendar/backends/caldav.py:60
+#: calendar/backends/caldav.py:63
 msgid "Contacting CalDAV server…"
 msgstr "正在联系 CalDAV 服务器…"
 
-#: calendar/backends/caldav.py:96 calendar/backends/caldav.py:204
+#: calendar/backends/caldav.py:99 calendar/backends/caldav.py:207
 msgid "Password not found in the keyring"
 msgstr "在钥匙串中未找到密码"
 
-#: calendar/backends/caldav.py:166
+#: calendar/backends/caldav.py:169
 msgid "The event has no CalDAV resource URL"
 msgstr "该活动没有 CalDAV 资源 URL"
 
-#: calendar/backends/caldav.py:215
+#: calendar/backends/caldav.py:218
 msgid "This CalDAV account is offline. It is now read-only."
 msgstr "这个 CalDAV 账户已离线，现在只能读取。"
 
-#: calendar/backends/caldav.py:274
+#: calendar/backends/caldav.py:283
 #, python-format
 msgid "Calendar CalDAV password for %s"
 msgstr "'%s'的日历 CalDAV 密码"
 
-#: calendar/backends/caldav.py:276
+#: calendar/backends/caldav.py:285
 msgid "Could not save the password in the keyring"
 msgstr "无法将密码保存在钥匙串中"
 
-#: calendar/backends/caldav.py:320
+#: calendar/backends/caldav.py:327
 msgid "A server URL is required"
 msgstr "需要服务器网址"
 
-#: calendar/backends/caldav.py:324
+#: calendar/backends/caldav.py:331
 msgid "CalDAV server URLs must use HTTP or HTTPS"
 msgstr "CalDAV 服务器的 URL 必须使用 HTTP 或 HTTPS"
 
@@ -644,12 +667,12 @@ msgstr "在线账户没有返回访问令牌"
 msgid "Could not obtain Google authorization: %s"
 msgstr "无法获取谷歌授权：%s"
 
-#: calendar/views/month_view.py:263
+#: calendar/views/month_view.py:264
 #, python-format
 msgid "+%d more"
 msgstr "还有 %d 个"
 
-#: calendar/widgets/mini_calendar.py:136
+#: calendar/widgets/mini_calendar.py:137
 msgid "Year"
 msgstr "年"
 
@@ -670,97 +693,93 @@ msgstr[0] "%d 分钟"
 msgid "Alarm in %s"
 msgstr "%s 的闹钟"
 
-#: clocks/clocks_app.py:131
-msgid "Alarms"
-msgstr "闹钟"
-
-#: clocks/clocks_app.py:133
+#: clocks/clocks_app.py:138
 msgid "Add"
 msgstr "添加"
 
-#: clocks/clocks_app.py:150
+#: clocks/clocks_app.py:155
 msgid "No alarms are set"
 msgstr "没有设置闹钟"
 
-#: clocks/clocks_app.py:226
+#: clocks/clocks_app.py:231
 msgid "Alarms will not ring."
 msgstr "闹钟不会响。"
 
-#: clocks/clocks_app.py:249
+#: clocks/clocks_app.py:254
 #, python-format
 msgid "Could not load alarms: %s"
 msgstr "无法加载闹钟：%s"
 
-#: clocks/clocks_app.py:297 agent/agent.py:98 agent/agent.py:192
+#: clocks/clocks_app.py:310 agent/agent.py:98 agent/agent.py:192
 msgid "Alarm"
 msgstr "闹钟"
 
-#: clocks/clocks_app.py:333
+#: clocks/clocks_app.py:346
 msgid "Could not update alarm"
 msgstr "无法更新闹钟"
 
-#: clocks/clocks_app.py:358
+#: clocks/clocks_app.py:371
 msgid "New Alarm"
 msgstr "新建闹钟"
 
-#: clocks/clocks_app.py:408
+#: clocks/clocks_app.py:421
 msgid "Time"
 msgstr "时间"
 
-#: clocks/clocks_app.py:448 clocks/clocks_app.py:558
+#: clocks/clocks_app.py:461 clocks/clocks_app.py:571
 #, python-format
 msgid "Every %s"
 msgstr "每隔 %s"
 
-#: clocks/clocks_app.py:459
+#: clocks/clocks_app.py:472
 msgid "Choose a date"
 msgstr "选择日期"
 
-#: clocks/clocks_app.py:470
+#: clocks/clocks_app.py:483
 msgid "Clear date"
 msgstr "清除日期"
 
-#: clocks/clocks_app.py:488
+#: clocks/clocks_app.py:501
 msgid "Audio files"
 msgstr "音频文件"
 
-#: clocks/clocks_app.py:496
+#: clocks/clocks_app.py:509
 msgid "Choose a sound"
 msgstr "选择声音"
 
-#: clocks/clocks_app.py:500
+#: clocks/clocks_app.py:513
 msgid "Select"
 msgstr "选择"
 
-#: clocks/clocks_app.py:512
+#: clocks/clocks_app.py:525
 msgid "Play selected sound"
 msgstr "播放所选声音"
 
-#: clocks/clocks_app.py:518
+#: clocks/clocks_app.py:531
 msgid "Seconds between sounds"
 msgstr "声音之间的秒数"
 
-#: clocks/clocks_app.py:519
+#: clocks/clocks_app.py:532
 msgid "seconds"
 msgstr "秒"
 
-#: clocks/clocks_app.py:537
+#: clocks/clocks_app.py:550
 msgid "Sound"
 msgstr "声音"
 
-#: clocks/clocks_app.py:556 clocks/clocks_app.py:660
+#: clocks/clocks_app.py:569 clocks/clocks_app.py:673
 msgid "Every day"
 msgstr "每天"
 
-#: clocks/clocks_app.py:639
+#: clocks/clocks_app.py:652
 msgid "Could not delete alarm"
 msgstr "无法删除闹钟"
 
-#: clocks/clocks_app.py:640
+#: clocks/clocks_app.py:653
 msgid "Could not save alarm"
 msgstr "无法保存闹钟"
 
-#: clocks/clocks_app.py:707
+#: clocks/clocks_app.py:720
 msgid "Could not open alarm database"
 msgstr "无法打开闹钟数据库"
 
@@ -777,8 +796,8 @@ msgid "Snooze"
 msgstr "稍后提醒"
 
 #: agent/agent.py:212
-msgid "Open Clocks"
-msgstr "打开时钟"
+msgid "Open Alarms"
+msgstr "未处理的警报"
 
 #: agent/agent.py:215 agent/agent.py:285
 msgid "Dismiss"
@@ -804,30 +823,30 @@ msgid "This event started %d minute ago"
 msgid_plural "This event started %d minutes ago"
 msgstr[0] "这个活动在 %d 分钟前开始"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "MON"
 msgstr "周一"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "TUE"
 msgstr "周二"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "WED"
 msgstr "周三"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "THU"
 msgstr "周四"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "FRI"
 msgstr "周五"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SAT"
 msgstr "周六"
 
-#: clockenstein/formatting.py:11
+#: clockenstein/formatting.py:12
 msgid "SUN"
 msgstr "周日"
