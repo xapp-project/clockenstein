@@ -37,6 +37,16 @@ class PreferencesDialog(Gtk.Dialog):
         box.pack_start(row, False, False, 0)
 
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=12)
+        label = Gtk.Label(label=_("Minutes before events to trigger reminder"), xalign=0)
+        label.set_hexpand(True)
+        row.pack_start(label, True, True, 0)
+
+        spin = Gtk.SpinButton.new_with_range(0, 525600, 1)
+        settings.bind("reminder-minutes", spin, "value", Gio.SettingsBindFlags.DEFAULT)
+        row.pack_start(spin, False, False, 0)
+        box.pack_start(row, False, False, 0)
+
+        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=12)
         label = Gtk.Label(label=_("Time format"), xalign=0)
         label.set_hexpand(True)
         row.pack_start(label, True, True, 0)
