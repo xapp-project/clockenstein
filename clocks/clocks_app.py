@@ -26,7 +26,7 @@ _ = l10n("clockenstein")
 def _get_locale_weekday_initials():
     monday = datetime.date(2024, 1, 1)
     return tuple(
-        (monday + datetime.timedelta(days=offset)).strftime("%A")[:1].upper()
+        (monday + datetime.timedelta(days=offset)).strftime("%a").upper()
         for offset in range(7)
     )
 
