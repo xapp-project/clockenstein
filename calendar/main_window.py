@@ -17,7 +17,7 @@ from clockenstein import (AGENT_BUS_NAME, BUS_INTERFACE, BUS_NAME, BUS_PATH,
 from clockenstein.drawing import draw_centered_circle
 from clockenstein.formatting import (capitalize_first, format_time, resolve_first_weekday,
                         start_of_week)
-from clockenstein.misc import get_event_last_day, is_event_all_day
+from clockenstein.misc import get_calendar_key, get_event_last_day, is_event_all_day
 from dbus import notify_changed
 from store import CalendarManager, local_timezone, watch_timezone_changes
 from views.colors import apply_tinted_event_color
@@ -1243,6 +1243,30 @@ class MainWindow(Gtk.Window):
             notify_changed()
             self._refresh(refresh_remote=False)
         dialog.destroy()
+
+    def _has_open_dialog(self):
+        return any(window.get_modal() and window.get_visible()
+                   for window in Gtk.Window.list_toplevels()
+                   if window.get_transient_for() is self)
+
+    def open_event(self, key, date=None):
+        """Show an event given the uid the daemon uses for it over D-Bus."""
+        if self._has_open_dialog():
+            return
+        events = [event for event in self._get_available_events()
+                  if get_calendar_key(event) + ":" + event["uid"] == key]
+        # Occurrences of a recurring event can share their uid.
+        event = next((event for event in events if event["date_start"] == date),
+                     events[0] if events else None)
+        if event is None:
+            return
+        if date is None:
+            self.focus_date(event["date_start"])
+        self._on_event_activated(event)
+
+    def open_new_event(self, date=None):
+        if not self._has_open_dialog():
+            self._new_event(date)
 
     def _get_editable_calendars(self, event=None):
         calendars = [calendar_info for calendar_info in self.store.get_writable_calendars()
