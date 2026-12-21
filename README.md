@@ -20,6 +20,15 @@ Recurring CalDAV events share the same UID for all their instances. So
 in Clockenstein, these are read-only to prevent CRUD operations from
 affecting all instances at once.
 
+## Command line options
+
+Applets and other programs can open `clockenstein-calendar` at the right place:
+
+- `--date YYYY-MM-DD` shows the given date.
+- `--event UID` opens an event, using the `uid` returned by `GetEvents` over D-Bus.
+  Add `--date` to choose an occurrence of a recurring event.
+- `--new-event` opens the new event dialog. Add `--date` to set its date.
+
 ## Architecture and synchronization
 
 `clockenstein-calendar` and `clockenstein-clocks` are the client applications.

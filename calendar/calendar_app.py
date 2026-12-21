@@ -35,36 +35,51 @@ def _activate(application):
     window.show_all()
 
 
+def _parse_arguments(arguments):
+    """Return the requested date, event key and new event flag."""
+    date = event = None
+    new_event = False
+    index = 0
+    while index < len(arguments):
+        option, separator, value = arguments[index].partition("=")
+        index += 1
+        if option == "--new-event":
+            new_event = True
+        elif option in ("--date", "--event"):
+            if not separator:
+                if index >= len(arguments):
+                    raise ValueError(f"The {option} option requires a value.")
+                value = arguments[index]
+                index += 1
+            if option == "--event":
+                event = value
+            else:
+                try:
+                    date = datetime.date.fromisoformat(value)
+                except ValueError:
+                    raise ValueError(f"Invalid date: {value}") from None
+    return date, event, new_event
+
+
 def _command_line(application, command_line):
     arguments = [arg.decode() if isinstance(arg, bytes) else arg
                  for arg in command_line.get_arguments()]
-    requested_date = None
-    index = 1
-    while index < len(arguments):
-        argument = arguments[index]
-        if argument.startswith("--date="):
-            value = argument.partition("=")[2]
-        elif argument == "--date":
-            if index + 1 >= len(arguments):
-                command_line.printerr("The --date option requires a date.\n")
-                return 2
-            index += 1
-            value = arguments[index]
-        else:
-            index += 1
-            continue
-        try:
-            requested_date = datetime.date.fromisoformat(value)
-        except ValueError:
-            command_line.printerr(f"Invalid date: {value}\n")
-            return 2
-        index += 1
+    try:
+        date, event, new_event = _parse_arguments(arguments[1:])
+    except ValueError as error:
+        command_line.printerr_literal(f"{error}\n")
+        return 2
 
     application.activate()
     window = application.get_windows()[0]
-    if requested_date is not None:
-        window.focus_date(requested_date)
+    if date is not None:
+        window.focus_date(date)
     window.present()
+    # The event dialog blocks, so open it once this command line is handled.
+    if event is not None:
+        GLib.idle_add(window.open_event, event, date)
+    elif new_event:
+        GLib.idle_add(window.open_new_event, date)
     return 0
 
 
